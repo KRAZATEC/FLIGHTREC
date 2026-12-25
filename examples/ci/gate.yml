@@ -1,0 +1,19 @@
+# Example snippet for a trusted runner with a local API and locked installation.
+- name: Check release
+  shell: bash
+  working-directory: backend
+  env:
+    FR_API_TOKEN: ${{ secrets.FLIGHTREC_EDITOR }}
+    PROJECT: ${{ vars.FR_PROJECT }}
+    BASELINE: ${{ vars.FR_BASELINE }}
+    CANDIDATE: ${{ vars.FR_CANDIDATE }}
+  run: |
+    status=0
+    .venv/bin/python -Im flightrec.cli gate "$PROJECT" "$BASELINE" "$CANDIDATE" --timeout 30 --json > gate-summary.json || status=$?
+    case "$status" in
+      0) echo "Pass" ;;
+      2) echo "Blocked"; exit 2 ;;
+      3) echo "Incomplete evidence"; exit 3 ;;
+      5) echo "Warning requires review"; exit 5 ;;
+      *) echo "Execution failed"; exit 4 ;;
+    esac

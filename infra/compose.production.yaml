@@ -1,0 +1,52 @@
+x-app: &app
+  build:
+    context: ..
+    dockerfile: infra/Dockerfile.runtime
+  image: flightrec-local:0.0.0
+  init: true
+  read_only: true
+  cap_drop: [ALL]
+  security_opt: [no-new-privileges:true]
+  tmpfs: ["/tmp:rw,noexec,nosuid,size=32m"]
+  networks: [data]
+  environment:
+    FLIGHTREC_PROFILE: production
+    FLIGHTREC_DATABASE_URL: ${FLIGHTREC_DATABASE_URL:?TLS verified production URL required}
+    PGSSLROOTCERT: /run/secrets/database_ca
+  secrets: [database_ca]
+  stop_grace_period: 30s
+services:
+  migrate:
+    <<: *app
+    profiles: [maintenance]
+    environment:
+      FLIGHTREC_PROFILE: production
+      FLIGHTREC_DATABASE_URL: ${MIGRATION_DATABASE_URL:?dedicated TLS migration identity required}
+      PGSSLROOTCERT: /run/secrets/database_ca
+    command: ["alembic","upgrade","head"]
+  api:
+    <<: *app
+    command: ["uvicorn","flightrec.api:create_app","--factory","--host","0.0.0.0","--port","8000","--no-access-log","--no-proxy-headers"]
+    ports: ["127.0.0.1:8181:8000"]
+    healthcheck:
+      test: ["CMD", "/app/backend/.venv/bin/python","-Ic","from http.client import HTTPConnection; c=HTTPConnection('127.0.0.1',8000,timeout=3); c.request('GET','/health/ready'); exit(c.getresponse().status!=200)"]
+      interval: 20s
+      retries: 4
+  worker:
+    <<: *app
+    command: ["flightrec.runner"]
+    depends_on:
+      api: {condition: service_healthy}
+  scheduler:
+    <<: *app
+    profiles: [schedule]
+    command: ["flightrec.operations"]
+    depends_on:
+      api: {condition: service_healthy}
+networks:
+  data:
+    external: true
+    name: flightrec-private
+secrets:
+  database_ca:
+    file: ${DATABASE_CA:?supply CA file}

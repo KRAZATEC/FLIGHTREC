@@ -1,0 +1,47 @@
+[
+  {
+    "report": "trivy",
+    "created": "2026-12-24T18:58:20.325474145Z",
+    "image": "sha256:45ba34e12a8ff9e945e0e088eb65311616ba8f41f1ccac1a66888ca989c72bc4",
+    "OS": {
+      "Family": "debian",
+      "Name": "12.13"
+    },
+    "targets": [
+      "/scan/runtime.tar (debian 12.13)",
+      "Python"
+    ],
+    "critical": 9,
+    "high": 139
+  },
+  {
+    "report": "trivy-alpine",
+    "created": "2026-12-24T19:02:11.738367372Z",
+    "image": "sha256:9322d2c7d8ea7849658674bdeb43573c13febd23de895f88fc1d4dadc31f8041",
+    "OS": {
+      "Family": "alpine",
+      "Name": "3.25.1"
+    },
+    "targets": [
+      "/scan/alpine.tar (alpine 3.25.1)",
+      "Python"
+    ],
+    "critical": 0,
+    "high": 4
+  },
+  {
+    "report": "trivy-patched",
+    "created": "2026-12-24T19:04:59.982496346Z",
+    "image": "sha256:441c822b45e3ecfc5a9079a5386338c4af330a4c1735f75fee257c766021a6f9",
+    "OS": {
+      "Family": "alpine",
+      "Name": "3.25.1"
+    },
+    "targets": [
+      "/scan/patched.tar (alpine 3.25.1)",
+      "Python"
+    ],
+    "critical": 0,
+    "high": 0
+  }
+]

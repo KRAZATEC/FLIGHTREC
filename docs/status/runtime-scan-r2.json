@@ -1,0 +1,15 @@
+{
+  "report": "release2",
+  "created": "2026-12-24T19:35:25.172724535Z",
+  "image": "sha256:dd1636ebddc7c6be417a16d2146768fe0d43f90e4d98870ed5d9140a0c1f8abb",
+  "OS": {
+    "Family": "alpine",
+    "Name": "3.25.1"
+  },
+  "targets": [
+    "/scan/release2.tar (alpine 3.25.1)",
+    "Python"
+  ],
+  "critical": 0,
+  "high": 0
+}

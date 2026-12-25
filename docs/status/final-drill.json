@@ -1,0 +1,40 @@
+{
+  "scale": {},
+  "samples": 1080,
+  "p95_ms": 381.1396999954013,
+  "requests": 100,
+  "concurrency": 10,
+  "head": "e69c7736abcdff4f9005b90135216825a6544ed1716f3ec37d02706990ca292f",
+  "backup_s": 0.9379999999946449,
+  "restore_s": 1.8910000000032596,
+  "database_bytes": 15521459,
+  "restored": {
+    "head": "cd2666c9398ee6f4e5f36e5a0b4386dc6c44fc3a1f704d6b83d2ad8c60bb5139",
+    "integrity": "self_consistent",
+    "entries": 11,
+    "replay": "partial",
+    "scope": "retained_signals",
+    "decision": "block"
+  },
+  "demo": {
+    "project": "39b6c523-2fd3-4d62-9b30-ee50596c9477",
+    "baseline": "66d98194-5ee9-44e1-9604-ed7145343dd7",
+    "candidate": "d151ae72-aff2-426c-9717-19cec4c423c6",
+    "incident": "ae0897fa-4098-46f7-84f8-3b25687c7fab",
+    "gates": {
+      "unchanged": "pass",
+      "paraphrase": "warn",
+      "mixed": "block"
+    },
+    "bundle": {
+      "head": "4629fa6e6c997d359de412637ba145c17ef40add8dce2e280d2bd7a0d3a5bafa",
+      "integrity": "self_consistent",
+      "entries": 7,
+      "replay": "partial",
+      "scope": "retained_signals",
+      "decision": "block"
+    }
+  },
+  "browser_exit": 0,
+  "bundle": "demo-8214309b.zip"
+}

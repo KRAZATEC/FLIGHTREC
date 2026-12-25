@@ -1,0 +1,67 @@
+services:
+  database:
+    image: postgres:17-bookworm@sha256:b05ed042e6779f57c6a9b67eb475035c254a7ac8b6dfb1280491aa5bd83da3b8
+    environment:
+      POSTGRES_DB: assurance
+      POSTGRES_USER: fixture_owner
+      POSTGRES_PASSWORD: ${FR_FIXTURE_PASSWORD:?temporary password required}
+      POSTGRES_INITDB_ARGS: "--auth-host=scram-sha-256"
+    networks:
+      isolated:
+        aliases: [wrongname]
+    tmpfs: [/var/lib/postgresql/data, /keys]
+    volumes:
+      - edge:/edge
+      - ./archive.sh:/archive.sh:ro
+      - ./restore.sh:/restore.sh:ro
+      - ./recovery-test.sh:/recovery-test.sh:ro
+    entrypoint: ["/bin/sh", "-ec"]
+    command:
+      - |
+        openssl req -x509 -newkey rsa:2048 -nodes -days 1 -subj /CN=database \
+          -addext subjectAltName=DNS:database -keyout /keys/key -out /keys/cert 2>/dev/null
+        openssl req -x509 -newkey rsa:2048 -nodes -days 1 -subj /CN=flightrec.invalid \
+          -addext subjectAltName=DNS:flightrec.invalid -keyout /edge/key -out /edge/cert 2>/dev/null
+        chmod 600 /keys/key /edge/key
+        chown 101:101 /edge/key
+        chown postgres:postgres /keys/key
+        exec docker-entrypoint.sh postgres -c ssl=on -c ssl_cert_file=/keys/cert \
+          -c ssl_key_file=/keys/key -c log_min_error_statement=panic
+    healthcheck:
+      test: ["CMD","pg_isready","-h","127.0.0.1","-U","fixture_owner","-d","assurance"]
+      interval: 2s
+      retries: 60
+  check:
+    image: flightrec-check
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    tmpfs: ["/tmp:rw,noexec,nosuid,size=32m"]
+    networks: [isolated]
+    environment:
+      FR_FIXTURE_PASSWORD: ${FR_FIXTURE_PASSWORD:?temporary password required}
+    volumes:
+      - ../backend/tests/integration/profile_smoke.py:/home/checker/backend/tests/integration/profile_smoke.py:ro
+    command: ["sleep","1800"]
+    extra_hosts: ["flightrec.invalid:127.0.0.1"]
+  proxy:
+    image: nginx:stable-alpine@sha256:83cc137be6094da4a311e2882a048eb15d463ff06250f4c05dd611d27468bdce
+    network_mode: service:check
+    read_only: true
+    user: "101:101"
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    tmpfs: ["/tmp:rw,noexec,nosuid,size=32m"]
+    volumes:
+      - edge:/tls:ro
+      - ./nginx.conf:/etc/nginx/nginx.conf:ro
+    entrypoint: ["nginx","-g","daemon off;"]
+volumes:
+  edge:
+    driver_opts:
+      type: tmpfs
+      device: tmpfs
+      o: size=1m,mode=0755
+networks:
+  isolated:
+    internal: true

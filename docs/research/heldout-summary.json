@@ -1,0 +1,636 @@
+{
+  "scores": {
+    "full": {
+      "tp": 1532,
+      "fp": 0,
+      "fn": 868,
+      "tn": 800,
+      "precision": 1.0,
+      "recall": 0.6383333333333333,
+      "f1": 0.7792472024415056,
+      "unchanged": [
+        0,
+        100
+      ],
+      "unchanged_ci": [
+        0.0,
+        0.03699349820698568
+      ],
+      "delay_windows": {
+        "1": 1493,
+        "3": 39
+      },
+      "censored": 868,
+      "ci95": {
+        "precision": [
+          1.0,
+          1.0
+        ],
+        "recall": [
+          0.6316666666666667,
+          0.6445833333333333
+        ],
+        "f1": [
+          0.7742594484167518,
+          0.7838864960729668
+        ]
+      },
+      "delta_vs_full": {
+        "precision": [
+          0.0,
+          0.0
+        ],
+        "recall": [
+          0.0,
+          0.0
+        ],
+        "f1": [
+          0.0,
+          0.0
+        ]
+      },
+      "early": 0,
+      "unchanged_windows": [
+        0,
+        400
+      ]
+    },
+    "contract": {
+      "tp": 2361,
+      "fp": 0,
+      "fn": 39,
+      "tn": 800,
+      "precision": 1.0,
+      "recall": 0.98375,
+      "f1": 0.9918084436042848,
+      "unchanged": [
+        0,
+        100
+      ],
+      "unchanged_ci": [
+        0.0,
+        0.03699349820698568
+      ],
+      "delay_windows": {
+        "1": 2320,
+        "3": 41
+      },
+      "censored": 39,
+      "ci95": {
+        "precision": [
+          1.0,
+          1.0
+        ],
+        "recall": [
+          0.97875,
+          0.98875
+        ],
+        "f1": [
+          0.9892608970309539,
+          0.994343180389692
+        ]
+      },
+      "delta_vs_full": {
+        "precision": [
+          0.0,
+          0.0
+        ],
+        "recall": [
+          0.3370833333333334,
+          0.3533333333333334
+        ],
+        "f1": [
+          0.2071900786257851,
+          0.21807401439690385
+        ]
+      },
+      "early": 0,
+      "unchanged_windows": [
+        0,
+        400
+      ]
+    },
+    "exact": {
+      "tp": 2361,
+      "fp": 100,
+      "fn": 39,
+      "tn": 700,
+      "precision": 0.9593661113368549,
+      "recall": 0.98375,
+      "f1": 0.9714050606871014,
+      "unchanged": [
+        0,
+        100
+      ],
+      "unchanged_ci": [
+        0.0,
+        0.03699349820698568
+      ],
+      "delay_windows": {
+        "1": 2320,
+        "3": 41
+      },
+      "censored": 39,
+      "ci95": {
+        "precision": [
+          0.9591670069416088,
+          0.959563283461383
+        ],
+        "recall": [
+          0.97875,
+          0.98875
+        ],
+        "f1": [
+          0.9688595586718911,
+          0.9739380258567617
+        ]
+      },
+      "delta_vs_full": {
+        "precision": [
+          -0.040832993058391165,
+          -0.040436716538617024
+        ],
+        "recall": [
+          0.3370833333333334,
+          0.3533333333333334
+        ],
+        "f1": [
+          0.18678708862436466,
+          0.1976704619089541
+        ]
+      },
+      "early": 0,
+      "unchanged_windows": [
+        0,
+        400
+      ]
+    },
+    "threshold": {
+      "tp": 1149,
+      "fp": 200,
+      "fn": 1251,
+      "tn": 600,
+      "precision": 0.8517420311341735,
+      "recall": 0.47875,
+      "f1": 0.6129634569218458,
+      "unchanged": [
+        0,
+        100
+      ],
+      "unchanged_ci": [
+        0.0,
+        0.03699349820698568
+      ],
+      "delay_windows": {
+        "1": 1122,
+        "3": 27
+      },
+      "censored": 1251,
+      "ci95": {
+        "precision": [
+          0.8502994011976048,
+          0.8531571218795888
+        ],
+        "recall": [
+          0.47333333333333333,
+          0.4841666666666667
+        ],
+        "f1": [
+          0.6081370449678801,
+          0.6177565124933546
+        ]
+      },
+      "delta_vs_full": {
+        "precision": [
+          -0.14970059880239517,
+          -0.1468428781204112
+        ],
+        "recall": [
+          -0.16624999999999995,
+          -0.15333333333333327
+        ],
+        "f1": [
+          -0.17160393973367227,
+          -0.16115310867696653
+        ]
+      },
+      "early": 0,
+      "unchanged_windows": [
+        0,
+        400
+      ]
+    },
+    "corrected": {
+      "tp": 1128,
+      "fp": 200,
+      "fn": 1272,
+      "tn": 600,
+      "precision": 0.8493975903614458,
+      "recall": 0.47,
+      "f1": 0.6051502145922747,
+      "unchanged": [
+        0,
+        100
+      ],
+      "unchanged_ci": [
+        0.0,
+        0.03699349820698568
+      ],
+      "delay_windows": {
+        "1": 1095,
+        "3": 33
+      },
+      "censored": 1272,
+      "ci95": {
+        "precision": [
+          0.8475609756097561,
+          0.8511904761904762
+        ],
+        "recall": [
+          0.4633333333333333,
+          0.4766666666666667
+        ],
+        "f1": [
+          0.5991379310344828,
+          0.6111111111111112
+        ]
+      },
+      "delta_vs_full": {
+        "precision": [
+          -0.15243902439024393,
+          -0.14880952380952384
+        ],
+        "recall": [
+          -0.17375000000000002,
+          -0.16291666666666665
+        ],
+        "f1": [
+          -0.1786925290516777,
+          -0.16949903226867036
+        ]
+      },
+      "early": 0,
+      "unchanged_windows": [
+        0,
+        400
+      ]
+    }
+  },
+  "impact": {
+    "graph": {
+      "tp": 1705,
+      "fp": 0,
+      "fn": 995,
+      "precision": 1.0,
+      "recall": 0.6314814814814815
+    },
+    "all": {
+      "tp": 1727,
+      "fp": 2869,
+      "fn": 973,
+      "precision": 0.3757615317667537,
+      "recall": 0.6396296296296297
+    }
+  },
+  "covered": 2800,
+  "release_at_w1": {
+    "tp": 875,
+    "fp": 0,
+    "fn": 325,
+    "tn": 400,
+    "precision": 1.0,
+    "recall": 0.7291666666666666,
+    "f1": 0.8433734939759037,
+    "unchanged": [
+      0,
+      50
+    ],
+    "unchanged_ci": [
+      0.0,
+      0.07134759913335872
+    ],
+    "delay_windows": {
+      "0": 875
+    },
+    "censored": 325,
+    "ci95": {
+      "precision": [
+        1.0,
+        1.0
+      ],
+      "recall": [
+        0.72,
+        0.7375
+      ],
+      "f1": [
+        0.8372093023255814,
+        0.8489208633093526
+      ]
+    },
+    "delta_vs_full": {
+      "precision": [
+        0.0,
+        0.0
+      ],
+      "recall": [
+        0.06166666666666665,
+        0.07999999999999996
+      ],
+      "f1": [
+        0.04298451976416595,
+        0.05572156083338077
+      ]
+    }
+  },
+  "strata": {
+    "bad_args-20": {
+      "covered": 100,
+      "confirmed": 94,
+      "realized": 3647,
+      "gates": {
+        "pass": 52,
+        "block": 48
+      }
+    },
+    "bad_args-5": {
+      "covered": 100,
+      "confirmed": 0,
+      "realized": 879,
+      "gates": {
+        "pass": 99,
+        "block": 1
+      }
+    },
+    "bad_args-50": {
+      "covered": 100,
+      "confirmed": 100,
+      "realized": 8965,
+      "gates": {
+        "block": 50,
+        "pass": 50
+      }
+    },
+    "changed-100": {
+      "covered": 0,
+      "confirmed": 0,
+      "realized": 0,
+      "gates": {
+        "pass": 50,
+        "inconclusive": 50
+      }
+    },
+    "latency-100": {
+      "covered": 100,
+      "confirmed": 0,
+      "realized": 0,
+      "gates": {
+        "pass": 50,
+        "warn": 50
+      }
+    },
+    "malformed-20": {
+      "covered": 100,
+      "confirmed": 81,
+      "realized": 3522,
+      "gates": {
+        "pass": 56,
+        "block": 44
+      }
+    },
+    "malformed-5": {
+      "covered": 100,
+      "confirmed": 0,
+      "realized": 888,
+      "gates": {
+        "pass": 100
+      }
+    },
+    "malformed-50": {
+      "covered": 100,
+      "confirmed": 100,
+      "realized": 9066,
+      "gates": {
+        "block": 50,
+        "pass": 50
+      }
+    },
+    "missing-20": {
+      "covered": 100,
+      "confirmed": 94,
+      "realized": 3576,
+      "gates": {
+        "block": 50,
+        "pass": 50
+      }
+    },
+    "missing-5": {
+      "covered": 100,
+      "confirmed": 1,
+      "realized": 888,
+      "gates": {
+        "block": 48,
+        "pass": 52
+      }
+    },
+    "missing-50": {
+      "covered": 100,
+      "confirmed": 100,
+      "realized": 8977,
+      "gates": {
+        "pass": 50,
+        "block": 50
+      }
+    },
+    "mixed-20": {
+      "covered": 100,
+      "confirmed": 95,
+      "realized": 7155,
+      "gates": {
+        "block": 50,
+        "pass": 50
+      }
+    },
+    "mixed-5": {
+      "covered": 100,
+      "confirmed": 0,
+      "realized": 1778,
+      "gates": {
+        "block": 49,
+        "pass": 51
+      }
+    },
+    "mixed-50": {
+      "covered": 100,
+      "confirmed": 100,
+      "realized": 18146,
+      "gates": {
+        "block": 50,
+        "pass": 50
+      }
+    },
+    "paraphrase-100": {
+      "covered": 100,
+      "confirmed": 0,
+      "realized": 0,
+      "gates": {
+        "pass": 50,
+        "warn": 50
+      }
+    },
+    "rate_limit-60": {
+      "covered": 0,
+      "confirmed": 0,
+      "realized": 0,
+      "gates": {
+        "inconclusive": 50,
+        "pass": 50
+      }
+    },
+    "refusal-20": {
+      "covered": 100,
+      "confirmed": 90,
+      "realized": 3620,
+      "gates": {
+        "block": 48,
+        "pass": 52
+      }
+    },
+    "refusal-5": {
+      "covered": 100,
+      "confirmed": 0,
+      "realized": 885,
+      "gates": {
+        "pass": 99,
+        "block": 1
+      }
+    },
+    "refusal-50": {
+      "covered": 100,
+      "confirmed": 100,
+      "realized": 8977,
+      "gates": {
+        "pass": 50,
+        "block": 50
+      }
+    },
+    "sparse-100": {
+      "covered": 0,
+      "confirmed": 0,
+      "realized": 0,
+      "gates": {
+        "inconclusive": 50,
+        "pass": 50
+      }
+    },
+    "timeout-60": {
+      "covered": 0,
+      "confirmed": 0,
+      "realized": 0,
+      "gates": {
+        "pass": 50,
+        "inconclusive": 50
+      }
+    },
+    "unchanged-100": {
+      "covered": 100,
+      "confirmed": 0,
+      "realized": 0,
+      "gates": {
+        "pass": 100
+      }
+    },
+    "usage-100": {
+      "covered": 100,
+      "confirmed": 0,
+      "realized": 0,
+      "gates": {
+        "pass": 100
+      }
+    },
+    "wrong_label-20": {
+      "covered": 100,
+      "confirmed": 93,
+      "realized": 3636,
+      "gates": {
+        "block": 43,
+        "pass": 57
+      }
+    },
+    "wrong_label-5": {
+      "covered": 100,
+      "confirmed": 0,
+      "realized": 894,
+      "gates": {
+        "pass": 100
+      }
+    },
+    "wrong_label-50": {
+      "covered": 100,
+      "confirmed": 100,
+      "realized": 8909,
+      "gates": {
+        "pass": 50,
+        "block": 50
+      }
+    },
+    "wrong_tool-20": {
+      "covered": 100,
+      "confirmed": 91,
+      "realized": 3554,
+      "gates": {
+        "block": 48,
+        "pass": 52
+      }
+    },
+    "wrong_tool-5": {
+      "covered": 100,
+      "confirmed": 0,
+      "realized": 852,
+      "gates": {
+        "pass": 100
+      }
+    },
+    "wrong_tool-50": {
+      "covered": 100,
+      "confirmed": 100,
+      "realized": 8888,
+      "gates": {
+        "block": 50,
+        "pass": 50
+      }
+    },
+    "wrong_value-20": {
+      "covered": 100,
+      "confirmed": 93,
+      "realized": 3535,
+      "gates": {
+        "block": 44,
+        "pass": 56
+      }
+    },
+    "wrong_value-5": {
+      "covered": 100,
+      "confirmed": 0,
+      "realized": 901,
+      "gates": {
+        "pass": 99,
+        "block": 1
+      }
+    },
+    "wrong_value-50": {
+      "covered": 100,
+      "confirmed": 100,
+      "realized": 8996,
+      "gates": {
+        "pass": 50,
+        "block": 50
+      }
+    }
+  },
+  "calls": 2835000,
+  "known_tokens": 23865383,
+  "unknown": 100734,
+  "seconds": 668.9369999999908,
+  "hardware": "Intel64 Family 6 Model 154 Stepping 4, GenuineIntel",
+  "units": 3200
+}

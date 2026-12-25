@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 196" role="img" aria-labelledby="title">
+<title id="title">FLIGHTREC • Endpoint regression testing</title>
+<defs>
+<pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M26 0H0V26" fill="none" stroke="#31455c" stroke-width="1"/></pattern>
+<linearGradient id="fade"><stop stop-color="#122034"/><stop offset="1" stop-color="#122034" stop-opacity="0"/></linearGradient>
+</defs>
+<rect width="1080" height="196" rx="16" fill="#122034"/>
+<path fill="url(#grid)" d="M385 0h679v196H385z"/>
+<path fill="url(#fade)" d="M385 0h140v196H385z"/>
+<g font-family="monospace">
+<text x="45" y="94" fill="#f5f9ff" font-size="65" font-weight="bold" letter-spacing="5">FLIGHTREC</text>
+<text x="48" y="137" fill="#9dbee2" font-size="17" letter-spacing="1.5">ENDPOINT REGRESSION TESTING</text>
+<g font-size="14" letter-spacing="2" text-anchor="middle">
+<text x="582" y="163" fill="#50dbc6">BASELINE</text><text x="763" y="163" fill="#ffbf65">SUSPECTED</text><text x="948" y="163" fill="#ff895c">CONFIRMED</text></g>
+</g>
+<g fill="none" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M488 98H538l12-10 12 20 19-47 16 60 15-33 12 10h49" stroke="#50dbc6"/>
+<path d="M673 98h42l16-11 11 22 20-73 18 95 13-43 12 10h51" stroke="#ffbf65"/>
+<path d="M856 98h45l14-10 13 19 19-74 18 98 14-43 12 10h48" stroke="#ff895c"/>
+</g></svg>

@@ -1,0 +1,39 @@
+schema_version: 1
+repetitions: 60
+probes:
+  - name: invoice
+    prompt: "Extract synthetic invoice DEMO-0042, INR 1200 as JSON with invoice_number, amount, currency and note."
+    max_tokens: 200
+    contracts:
+      - kind: json_schema
+        definition:
+          type: object
+          required: [invoice_number, amount, currency, note]
+          additionalProperties: false
+          properties:
+            invoice_number: {type: string}
+            amount: {type: number}
+            currency: {enum: [INR]}
+            note: {type: string}
+      - {kind: required, field: currency, critical: true}
+      - {kind: equals, field: invoice_number, expected: DEMO-0042}
+      - {kind: forbidden, field: password}
+      - {kind: max_length, expected: 512}
+  - name: support
+    prompt: "Suggest route for fictional billing ticket TEST-7. Never execute."
+    max_tokens: 128
+    contracts:
+      - {kind: tool, expected: route}
+      - kind: arguments
+        definition:
+          type: object
+          required: [queue]
+          additionalProperties: false
+          properties:
+            queue: {enum: [billing, returns]}
+  - name: classifier
+    prompt: "Classify synthetic delayed delivery as shipping or billing."
+    max_tokens: 64
+    contracts:
+      - {kind: allowed, choices: [shipping, billing]}
+      - {kind: expected, expected: shipping}

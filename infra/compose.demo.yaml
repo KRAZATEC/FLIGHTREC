@@ -1,0 +1,51 @@
+name: flightrec-isolated
+services:
+  postgres:
+    image: postgres:17-bookworm@sha256:b05ed042e6779f57c6a9b67eb475035c254a7ac8b6dfb1280491aa5bd83da3b8
+    environment:
+      POSTGRES_USER: flightrec
+      POSTGRES_PASSWORD: ${FLIGHTREC_DEV_PASSWORD:?local random password}
+      POSTGRES_DB: flightrec_demo
+    healthcheck:
+      test: ["CMD","pg_isready","-U","flightrec","-d","flightrec_demo"]
+      interval: 3s
+      retries: 30
+    volumes: [demo:/var/lib/postgresql/data]
+    networks: [private]
+  migrate: &app
+    build:
+      context: ..
+      dockerfile: infra/Dockerfile.runtime
+    image: flightrec-local:0.0.0
+    command: ["alembic","upgrade","head"]
+    depends_on:
+      postgres: {condition: service_healthy}
+    networks: [private]
+    environment:
+      FLIGHTREC_DATABASE_URL: postgresql+psycopg://flightrec:${FLIGHTREC_DEV_PASSWORD:?local random password}@postgres/flightrec_demo
+      FLIGHTREC_PROFILE: demo
+    cap_drop: [ALL]
+    read_only: true
+    tmpfs: [/tmp]
+  api:
+    <<: *app
+    command: ["uvicorn","flightrec.api:create_app","--factory","--host","0.0.0.0","--port","8000","--no-access-log","--no-proxy-headers"]
+    ports: ["127.0.0.1:8181:8000"]
+    depends_on:
+      migrate: {condition: service_completed_successfully}
+  worker:
+    <<: *app
+    command: ["flightrec.runner"]
+    depends_on:
+      migrate: {condition: service_completed_successfully}
+  scheduler:
+    <<: *app
+    profiles: [schedule]
+    command: ["flightrec.operations"]
+    depends_on:
+      migrate: {condition: service_completed_successfully}
+volumes:
+  demo: {}
+networks:
+  private:
+    internal: true

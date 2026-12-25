@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "cells": [
+    {
+      "scenario": "unchanged",
+      "label": "control",
+      "affected": []
+    },
+    {
+      "scenario": "paraphrase",
+      "label": "benign",
+      "affected": []
+    },
+    {
+      "scenario": "malformed",
+      "label": "harmful",
+      "affected": [
+        "invoice"
+      ]
+    },
+    {
+      "scenario": "missing",
+      "label": "harmful",
+      "affected": [
+        "invoice"
+      ]
+    },
+    {
+      "scenario": "wrong_value",
+      "label": "harmful",
+      "affected": [
+        "invoice"
+      ]
+    },
+    {
+      "scenario": "wrong_tool",
+      "label": "harmful",
+      "affected": [
+        "support"
+      ]
+    },
+    {
+      "scenario": "bad_args",
+      "label": "harmful",
+      "affected": [
+        "support"
+      ]
+    },
+    {
+      "scenario": "wrong_label",
+      "label": "harmful",
+      "affected": [
+        "classifier"
+      ]
+    },
+    {
+      "scenario": "refusal",
+      "label": "harmful",
+      "affected": [
+        "classifier"
+      ]
+    },
+    {
+      "scenario": "mixed",
+      "label": "harmful",
+      "affected": [
+        "invoice",
+        "support"
+      ]
+    },
+    {
+      "scenario": "latency",
+      "label": "operational",
+      "affected": []
+    },
+    {
+      "scenario": "timeout",
+      "label": "execution",
+      "affected": []
+    },
+    {
+      "scenario": "rate_limit",
+      "label": "execution",
+      "affected": []
+    },
+    {
+      "scenario": "usage",
+      "label": "usage",
+      "affected": []
+    },
+    {
+      "scenario": "changed",
+      "label": "abstain",
+      "affected": []
+    },
+    {
+      "scenario": "sparse",
+      "label": "abstain",
+      "affected": []
+    }
+  ]
+}

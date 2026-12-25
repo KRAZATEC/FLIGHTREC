@@ -1,0 +1,3871 @@
+{
+  "expanded_budget": {
+    "analysis": "sensitivity-v1",
+    "magnitude": {
+      "20": {
+        "detected": {
+          "contract": 80,
+          "full": 80,
+          "release": 80,
+          "review": 80,
+          "ten_points": 80,
+          "three_points": 80
+        },
+        "stages": {
+          "ten_points_corrected": 320,
+          "ten_points_decline": 320,
+          "ten_points_effect": 320,
+          "ten_points_raw": 320,
+          "three_points_corrected": 320,
+          "three_points_decline": 320,
+          "three_points_effect": 320,
+          "three_points_raw": 320
+        },
+        "total": 80,
+        "windows": 320
+      },
+      "5": {
+        "detected": {
+          "contract": 80,
+          "full": 80,
+          "release": 79,
+          "review": 80,
+          "ten_points": 0,
+          "three_points": 80
+        },
+        "stages": {
+          "ten_points_corrected": 0,
+          "ten_points_decline": 320,
+          "ten_points_effect": 0,
+          "ten_points_raw": 0,
+          "three_points_corrected": 310,
+          "three_points_decline": 320,
+          "three_points_effect": 310,
+          "three_points_raw": 310
+        },
+        "total": 80,
+        "windows": 320
+      },
+      "50": {
+        "detected": {
+          "contract": 80,
+          "full": 80,
+          "release": 80,
+          "review": 80,
+          "ten_points": 80,
+          "three_points": 80
+        },
+        "stages": {
+          "ten_points_corrected": 320,
+          "ten_points_decline": 320,
+          "ten_points_effect": 320,
+          "ten_points_raw": 320,
+          "three_points_corrected": 320,
+          "three_points_decline": 320,
+          "three_points_effect": 320,
+          "three_points_raw": 320
+        },
+        "total": 80,
+        "windows": 320
+      }
+    },
+    "noise_changed_stages": {
+      "three_points_corrected": 214,
+      "three_points_decline": 400,
+      "three_points_effect": 341,
+      "three_points_raw": 307
+    },
+    "noisy": {
+      "calls": 900000,
+      "covered": 200,
+      "gates": {
+        "block": 54,
+        "pass": 146
+      },
+      "known_synthetic_tokens": 7800000,
+      "scores": {
+        "contract": {
+          "censored": 100,
+          "ci95": {
+            "f1": [
+              0.0,
+              0.0
+            ],
+            "precision": null,
+            "recall": [
+              0.0,
+              0.0
+            ]
+          },
+          "delay_windows": {},
+          "delta_vs_full": {
+            "f1": [
+              -0.7804878048780488,
+              -0.6111111111111112
+            ],
+            "precision": null,
+            "recall": [
+              -0.64,
+              -0.44
+            ]
+          },
+          "f1": 0.0,
+          "fn": 100,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tn": 100,
+          "tp": 0,
+          "unchanged": [
+            0,
+            100
+          ],
+          "unchanged_ci": [
+            0.0,
+            0.03699349820698568
+          ]
+        },
+        "corrected": {
+          "censored": 100,
+          "ci95": {
+            "f1": [
+              0.0,
+              0.0
+            ],
+            "precision": null,
+            "recall": [
+              0.0,
+              0.0
+            ]
+          },
+          "delay_windows": {},
+          "delta_vs_full": {
+            "f1": [
+              -0.7804878048780488,
+              -0.6111111111111112
+            ],
+            "precision": null,
+            "recall": [
+              -0.64,
+              -0.44
+            ]
+          },
+          "f1": 0.0,
+          "fn": 100,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tn": 100,
+          "tp": 0,
+          "unchanged": [
+            0,
+            100
+          ],
+          "unchanged_ci": [
+            0.0,
+            0.03699349820698568
+          ]
+        },
+        "exact": {
+          "censored": 100,
+          "ci95": {
+            "f1": [
+              0.0,
+              0.0
+            ],
+            "precision": null,
+            "recall": [
+              0.0,
+              0.0
+            ]
+          },
+          "delay_windows": {},
+          "delta_vs_full": {
+            "f1": [
+              -0.7804878048780488,
+              -0.6111111111111112
+            ],
+            "precision": null,
+            "recall": [
+              -0.64,
+              -0.44
+            ]
+          },
+          "f1": 0.0,
+          "fn": 100,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tn": 100,
+          "tp": 0,
+          "unchanged": [
+            0,
+            100
+          ],
+          "unchanged_ci": [
+            0.0,
+            0.03699349820698568
+          ]
+        },
+        "full": {
+          "censored": 46,
+          "ci95": {
+            "f1": [
+              0.6111111111111112,
+              0.7804878048780488
+            ],
+            "precision": [
+              1.0,
+              1.0
+            ],
+            "recall": [
+              0.44,
+              0.64
+            ]
+          },
+          "delay_windows": {
+            "1": 38,
+            "3": 16
+          },
+          "delta_vs_full": {
+            "f1": [
+              0.0,
+              0.0
+            ],
+            "precision": [
+              0.0,
+              0.0
+            ],
+            "recall": [
+              0.0,
+              0.0
+            ]
+          },
+          "f1": 0.7012987012987013,
+          "fn": 46,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 0.54,
+          "tn": 100,
+          "tp": 54,
+          "unchanged": [
+            0,
+            100
+          ],
+          "unchanged_ci": [
+            0.0,
+            0.03699349820698568
+          ]
+        },
+        "release": {
+          "censored": 46,
+          "ci95": {
+            "f1": [
+              0.6111111111111112,
+              0.7804878048780488
+            ],
+            "precision": [
+              1.0,
+              1.0
+            ],
+            "recall": [
+              0.44,
+              0.64
+            ]
+          },
+          "delay_windows": {
+            "0": 54
+          },
+          "delta_vs_full": {
+            "f1": [
+              -0.060230597143348774,
+              0.06176610771697213
+            ],
+            "precision": [
+              0.0,
+              0.0
+            ],
+            "recall": [
+              -0.07000000000000006,
+              0.07000000000000006
+            ]
+          },
+          "f1": 0.7012987012987013,
+          "fn": 46,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 0.54,
+          "tn": 100,
+          "tp": 54,
+          "unchanged": [
+            0,
+            100
+          ],
+          "unchanged_ci": [
+            0.0,
+            0.03699349820698568
+          ]
+        },
+        "review": {
+          "censored": 100,
+          "ci95": {
+            "f1": [
+              0.0,
+              0.0
+            ],
+            "precision": null,
+            "recall": [
+              0.0,
+              0.0
+            ]
+          },
+          "delay_windows": {},
+          "delta_vs_full": {
+            "f1": [
+              -0.7804878048780488,
+              -0.6111111111111112
+            ],
+            "precision": null,
+            "recall": [
+              -0.64,
+              -0.44
+            ]
+          },
+          "f1": 0.0,
+          "fn": 100,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tn": 100,
+          "tp": 0,
+          "unchanged": [
+            0,
+            100
+          ],
+          "unchanged_ci": [
+            0.0,
+            0.03699349820698568
+          ]
+        },
+        "ten_points": {
+          "censored": 100,
+          "ci95": {
+            "f1": [
+              0.0,
+              0.0
+            ],
+            "precision": null,
+            "recall": [
+              0.0,
+              0.0
+            ]
+          },
+          "delay_windows": {},
+          "delta_vs_full": {
+            "f1": [
+              -0.7804878048780488,
+              -0.6111111111111112
+            ],
+            "precision": null,
+            "recall": [
+              -0.64,
+              -0.44
+            ]
+          },
+          "f1": 0.0,
+          "fn": 100,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tn": 100,
+          "tp": 0,
+          "unchanged": [
+            0,
+            100
+          ],
+          "unchanged_ci": [
+            0.0,
+            0.03699349820698568
+          ]
+        },
+        "three_points": {
+          "censored": 46,
+          "ci95": {
+            "f1": [
+              0.6111111111111112,
+              0.7804878048780488
+            ],
+            "precision": [
+              1.0,
+              1.0
+            ],
+            "recall": [
+              0.44,
+              0.64
+            ]
+          },
+          "delay_windows": {
+            "1": 38,
+            "3": 16
+          },
+          "delta_vs_full": {
+            "f1": [
+              0.0,
+              0.0
+            ],
+            "precision": [
+              0.0,
+              0.0
+            ],
+            "recall": [
+              0.0,
+              0.0
+            ]
+          },
+          "f1": 0.7012987012987013,
+          "fn": 46,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 0.54,
+          "tn": 100,
+          "tp": 54,
+          "unchanged": [
+            0,
+            100
+          ],
+          "unchanged_ci": [
+            0.0,
+            0.03699349820698568
+          ]
+        },
+        "threshold": {
+          "censored": 100,
+          "ci95": {
+            "f1": [
+              0.0,
+              0.0
+            ],
+            "precision": null,
+            "recall": [
+              0.0,
+              0.0
+            ]
+          },
+          "delay_windows": {},
+          "delta_vs_full": {
+            "f1": [
+              -0.7804878048780488,
+              -0.6111111111111112
+            ],
+            "precision": null,
+            "recall": [
+              -0.64,
+              -0.44
+            ]
+          },
+          "f1": 0.0,
+          "fn": 100,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tn": 100,
+          "tp": 0,
+          "unchanged": [
+            0,
+            100
+          ],
+          "unchanged_ci": [
+            0.0,
+            0.03699349820698568
+          ]
+        }
+      },
+      "stages": {
+        "ten_points": {
+          "corrected": 0,
+          "decline": 557,
+          "effect": 0,
+          "raw": 0
+        },
+        "three_points": {
+          "corrected": 214,
+          "decline": 557,
+          "effect": 343,
+          "raw": 309
+        }
+      },
+      "trajectories": 200,
+      "unknown_usage": 0,
+      "windows": 800
+    },
+    "original": {
+      "calls": 1405200,
+      "covered": 280,
+      "gates": {
+        "block": 239,
+        "inconclusive": 40,
+        "pass": 21,
+        "warn": 20
+      },
+      "known_synthetic_tokens": 11481489,
+      "scores": {
+        "contract": {
+          "censored": 0,
+          "ci95": {
+            "f1": [
+              1.0,
+              1.0
+            ],
+            "precision": [
+              1.0,
+              1.0
+            ],
+            "recall": [
+              1.0,
+              1.0
+            ]
+          },
+          "delay_windows": {
+            "1": 240
+          },
+          "delta_vs_full": {
+            "f1": [
+              0.0,
+              0.0
+            ],
+            "precision": [
+              0.0,
+              0.0
+            ],
+            "recall": [
+              0.0,
+              0.0
+            ]
+          },
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 80,
+          "tp": 240,
+          "unchanged": [
+            0,
+            10
+          ],
+          "unchanged_ci": [
+            0.0,
+            0.2775327998628892
+          ]
+        },
+        "corrected": {
+          "censored": 120,
+          "ci95": {
+            "f1": [
+              0.631578947368421,
+              0.631578947368421
+            ],
+            "precision": [
+              0.8571428571428571,
+              0.8571428571428571
+            ],
+            "recall": [
+              0.5,
+              0.5
+            ]
+          },
+          "delay_windows": {
+            "1": 119,
+            "3": 1
+          },
+          "delta_vs_full": {
+            "f1": [
+              -0.368421052631579,
+              -0.368421052631579
+            ],
+            "precision": [
+              -0.1428571428571429,
+              -0.1428571428571429
+            ],
+            "recall": [
+              -0.5,
+              -0.5
+            ]
+          },
+          "f1": 0.631578947368421,
+          "fn": 120,
+          "fp": 20,
+          "precision": 0.8571428571428571,
+          "recall": 0.5,
+          "tn": 60,
+          "tp": 120,
+          "unchanged": [
+            0,
+            10
+          ],
+          "unchanged_ci": [
+            0.0,
+            0.2775327998628892
+          ]
+        },
+        "exact": {
+          "censored": 0,
+          "ci95": {
+            "f1": [
+              0.9795918367346939,
+              0.9795918367346939
+            ],
+            "precision": [
+              0.96,
+              0.96
+            ],
+            "recall": [
+              1.0,
+              1.0
+            ]
+          },
+          "delay_windows": {
+            "1": 240
+          },
+          "delta_vs_full": {
+            "f1": [
+              -0.020408163265306145,
+              -0.020408163265306145
+            ],
+            "precision": [
+              -0.040000000000000036,
+              -0.040000000000000036
+            ],
+            "recall": [
+              0.0,
+              0.0
+            ]
+          },
+          "f1": 0.9795918367346939,
+          "fn": 0,
+          "fp": 10,
+          "precision": 0.96,
+          "recall": 1.0,
+          "tn": 70,
+          "tp": 240,
+          "unchanged": [
+            0,
+            10
+          ],
+          "unchanged_ci": [
+            0.0,
+            0.2775327998628892
+          ]
+        },
+        "full": {
+          "censored": 0,
+          "ci95": {
+            "f1": [
+              1.0,
+              1.0
+            ],
+            "precision": [
+              1.0,
+              1.0
+            ],
+            "recall": [
+              1.0,
+              1.0
+            ]
+          },
+          "delay_windows": {
+            "1": 236,
+            "3": 4
+          },
+          "delta_vs_full": {
+            "f1": [
+              0.0,
+              0.0
+            ],
+            "precision": [
+              0.0,
+              0.0
+            ],
+            "recall": [
+              0.0,
+              0.0
+            ]
+          },
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 80,
+          "tp": 240,
+          "unchanged": [
+            0,
+            10
+          ],
+          "unchanged_ci": [
+            0.0,
+            0.2775327998628892
+          ]
+        },
+        "release": {
+          "censored": 1,
+          "ci95": {
+            "f1": [
+              0.9937106918238994,
+              1.0
+            ],
+            "precision": [
+              1.0,
+              1.0
+            ],
+            "recall": [
+              0.9875,
+              1.0
+            ]
+          },
+          "delay_windows": {
+            "0": 239
+          },
+          "delta_vs_full": {
+            "f1": [
+              -0.0062893081761006275,
+              0.0
+            ],
+            "precision": [
+              0.0,
+              0.0
+            ],
+            "recall": [
+              -0.012499999999999956,
+              0.0
+            ]
+          },
+          "f1": 0.9979123173277662,
+          "fn": 1,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 0.9958333333333333,
+          "tn": 80,
+          "tp": 239,
+          "unchanged": [
+            0,
+            10
+          ],
+          "unchanged_ci": [
+            0.0,
+            0.2775327998628892
+          ]
+        },
+        "review": {
+          "censored": 0,
+          "ci95": {
+            "f1": [
+              1.0,
+              1.0
+            ],
+            "precision": [
+              1.0,
+              1.0
+            ],
+            "recall": [
+              1.0,
+              1.0
+            ]
+          },
+          "delay_windows": {
+            "1": 240
+          },
+          "delta_vs_full": {
+            "f1": [
+              0.0,
+              0.0
+            ],
+            "precision": [
+              0.0,
+              0.0
+            ],
+            "recall": [
+              0.0,
+              0.0
+            ]
+          },
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 80,
+          "tp": 240,
+          "unchanged": [
+            0,
+            10
+          ],
+          "unchanged_ci": [
+            0.0,
+            0.2775327998628892
+          ]
+        },
+        "ten_points": {
+          "censored": 80,
+          "ci95": {
+            "f1": [
+              0.8,
+              0.8
+            ],
+            "precision": [
+              1.0,
+              1.0
+            ],
+            "recall": [
+              0.6666666666666666,
+              0.6666666666666666
+            ]
+          },
+          "delay_windows": {
+            "1": 160
+          },
+          "delta_vs_full": {
+            "f1": [
+              -0.19999999999999996,
+              -0.19999999999999996
+            ],
+            "precision": [
+              0.0,
+              0.0
+            ],
+            "recall": [
+              -0.33333333333333337,
+              -0.33333333333333337
+            ]
+          },
+          "f1": 0.8,
+          "fn": 80,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 0.6666666666666666,
+          "tn": 80,
+          "tp": 160,
+          "unchanged": [
+            0,
+            10
+          ],
+          "unchanged_ci": [
+            0.0,
+            0.2775327998628892
+          ]
+        },
+        "three_points": {
+          "censored": 0,
+          "ci95": {
+            "f1": [
+              1.0,
+              1.0
+            ],
+            "precision": [
+              1.0,
+              1.0
+            ],
+            "recall": [
+              1.0,
+              1.0
+            ]
+          },
+          "delay_windows": {
+            "1": 236,
+            "3": 4
+          },
+          "delta_vs_full": {
+            "f1": [
+              0.0,
+              0.0
+            ],
+            "precision": [
+              0.0,
+              0.0
+            ],
+            "recall": [
+              0.0,
+              0.0
+            ]
+          },
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 80,
+          "tp": 240,
+          "unchanged": [
+            0,
+            10
+          ],
+          "unchanged_ci": [
+            0.0,
+            0.2775327998628892
+          ]
+        },
+        "threshold": {
+          "censored": 120,
+          "ci95": {
+            "f1": [
+              0.631578947368421,
+              0.631578947368421
+            ],
+            "precision": [
+              0.8571428571428571,
+              0.8571428571428571
+            ],
+            "recall": [
+              0.5,
+              0.5
+            ]
+          },
+          "delay_windows": {
+            "1": 119,
+            "3": 1
+          },
+          "delta_vs_full": {
+            "f1": [
+              -0.368421052631579,
+              -0.368421052631579
+            ],
+            "precision": [
+              -0.1428571428571429,
+              -0.1428571428571429
+            ],
+            "recall": [
+              -0.5,
+              -0.5
+            ]
+          },
+          "f1": 0.631578947368421,
+          "fn": 120,
+          "fp": 20,
+          "precision": 0.8571428571428571,
+          "recall": 0.5,
+          "tn": 60,
+          "tp": 120,
+          "unchanged": [
+            0,
+            10
+          ],
+          "unchanged_ci": [
+            0.0,
+            0.2775327998628892
+          ]
+        }
+      },
+      "stages": {
+        "ten_points": {
+          "corrected": 640,
+          "decline": 960,
+          "effect": 640,
+          "raw": 640
+        },
+        "three_points": {
+          "corrected": 950,
+          "decline": 960,
+          "effect": 950,
+          "raw": 950
+        }
+      },
+      "trajectories": 320,
+      "unknown_usage": 79088,
+      "windows": 1280
+    },
+    "strata": {
+      "bad_args-20": {
+        "contract": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        },
+        "full": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        },
+        "review": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        }
+      },
+      "bad_args-5": {
+        "contract": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        },
+        "full": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        },
+        "review": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        }
+      },
+      "bad_args-50": {
+        "contract": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        },
+        "full": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        },
+        "review": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        }
+      },
+      "changed-100": {
+        "contract": {
+          "f1": null,
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tn": 10,
+          "tp": 0
+        },
+        "full": {
+          "f1": null,
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tn": 10,
+          "tp": 0
+        },
+        "review": {
+          "f1": null,
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tn": 10,
+          "tp": 0
+        }
+      },
+      "latency-100": {
+        "contract": {
+          "f1": null,
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tn": 10,
+          "tp": 0
+        },
+        "full": {
+          "f1": null,
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tn": 10,
+          "tp": 0
+        },
+        "review": {
+          "f1": null,
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tn": 10,
+          "tp": 0
+        }
+      },
+      "malformed-20": {
+        "contract": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        },
+        "full": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        },
+        "review": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        }
+      },
+      "malformed-5": {
+        "contract": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        },
+        "full": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        },
+        "review": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        }
+      },
+      "malformed-50": {
+        "contract": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        },
+        "full": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        },
+        "review": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        }
+      },
+      "missing-20": {
+        "contract": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        },
+        "full": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        },
+        "review": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        }
+      },
+      "missing-5": {
+        "contract": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        },
+        "full": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        },
+        "review": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        }
+      },
+      "missing-50": {
+        "contract": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        },
+        "full": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        },
+        "review": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        }
+      },
+      "mixed-20": {
+        "contract": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        },
+        "full": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        },
+        "review": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        }
+      },
+      "mixed-5": {
+        "contract": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        },
+        "full": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        },
+        "review": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        }
+      },
+      "mixed-50": {
+        "contract": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        },
+        "full": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        },
+        "review": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        }
+      },
+      "paraphrase-100": {
+        "contract": {
+          "f1": null,
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tn": 10,
+          "tp": 0
+        },
+        "full": {
+          "f1": null,
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tn": 10,
+          "tp": 0
+        },
+        "review": {
+          "f1": null,
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tn": 10,
+          "tp": 0
+        }
+      },
+      "rate_limit-60": {
+        "contract": {
+          "f1": null,
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tn": 10,
+          "tp": 0
+        },
+        "full": {
+          "f1": null,
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tn": 10,
+          "tp": 0
+        },
+        "review": {
+          "f1": null,
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tn": 10,
+          "tp": 0
+        }
+      },
+      "refusal-20": {
+        "contract": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        },
+        "full": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        },
+        "review": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        }
+      },
+      "refusal-5": {
+        "contract": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        },
+        "full": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        },
+        "review": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        }
+      },
+      "refusal-50": {
+        "contract": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        },
+        "full": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        },
+        "review": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        }
+      },
+      "sparse-100": {
+        "contract": {
+          "f1": null,
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tn": 10,
+          "tp": 0
+        },
+        "full": {
+          "f1": null,
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tn": 10,
+          "tp": 0
+        },
+        "review": {
+          "f1": null,
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tn": 10,
+          "tp": 0
+        }
+      },
+      "timeout-60": {
+        "contract": {
+          "f1": null,
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tn": 10,
+          "tp": 0
+        },
+        "full": {
+          "f1": null,
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tn": 10,
+          "tp": 0
+        },
+        "review": {
+          "f1": null,
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tn": 10,
+          "tp": 0
+        }
+      },
+      "unchanged-100": {
+        "contract": {
+          "f1": null,
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tn": 10,
+          "tp": 0
+        },
+        "full": {
+          "f1": null,
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tn": 10,
+          "tp": 0
+        },
+        "review": {
+          "f1": null,
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tn": 10,
+          "tp": 0
+        }
+      },
+      "usage-100": {
+        "contract": {
+          "f1": null,
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tn": 10,
+          "tp": 0
+        },
+        "full": {
+          "f1": null,
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tn": 10,
+          "tp": 0
+        },
+        "review": {
+          "f1": null,
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tn": 10,
+          "tp": 0
+        }
+      },
+      "wrong_label-20": {
+        "contract": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        },
+        "full": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        },
+        "review": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        }
+      },
+      "wrong_label-5": {
+        "contract": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        },
+        "full": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        },
+        "review": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        }
+      },
+      "wrong_label-50": {
+        "contract": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        },
+        "full": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        },
+        "review": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        }
+      },
+      "wrong_tool-20": {
+        "contract": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        },
+        "full": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        },
+        "review": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        }
+      },
+      "wrong_tool-5": {
+        "contract": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        },
+        "full": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        },
+        "review": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        }
+      },
+      "wrong_tool-50": {
+        "contract": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        },
+        "full": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        },
+        "review": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        }
+      },
+      "wrong_value-20": {
+        "contract": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        },
+        "full": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        },
+        "review": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        }
+      },
+      "wrong_value-5": {
+        "contract": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        },
+        "full": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        },
+        "review": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        }
+      },
+      "wrong_value-50": {
+        "contract": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        },
+        "full": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        },
+        "review": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        }
+      }
+    },
+    "suite": "db6c3d7d4b901d3fa9d804eb894c698fdf4441a54a4f5be57f9ec7284c6f20a8"
+  },
+  "original_budget": {
+    "analysis": "kernel-v1",
+    "magnitude": {
+      "20": {
+        "detected": {
+          "contract": 80,
+          "full": 76,
+          "release": 72,
+          "review": 80,
+          "ten_points": 76,
+          "three_points": 76
+        },
+        "stages": {
+          "ten_points_corrected": 291,
+          "ten_points_decline": 320,
+          "ten_points_effect": 314,
+          "ten_points_raw": 314,
+          "three_points_corrected": 291,
+          "three_points_decline": 320,
+          "three_points_effect": 320,
+          "three_points_raw": 314
+        },
+        "total": 80,
+        "windows": 320
+      },
+      "5": {
+        "detected": {
+          "contract": 79,
+          "full": 0,
+          "release": 20,
+          "review": 70,
+          "ten_points": 0,
+          "three_points": 0
+        },
+        "stages": {
+          "ten_points_corrected": 3,
+          "ten_points_decline": 299,
+          "ten_points_effect": 34,
+          "ten_points_raw": 34,
+          "three_points_corrected": 3,
+          "three_points_decline": 299,
+          "three_points_effect": 259,
+          "three_points_raw": 34
+        },
+        "total": 80,
+        "windows": 320
+      },
+      "50": {
+        "detected": {
+          "contract": 80,
+          "full": 80,
+          "release": 80,
+          "review": 80,
+          "ten_points": 80,
+          "three_points": 80
+        },
+        "stages": {
+          "ten_points_corrected": 320,
+          "ten_points_decline": 320,
+          "ten_points_effect": 320,
+          "ten_points_raw": 320,
+          "three_points_corrected": 320,
+          "three_points_decline": 320,
+          "three_points_effect": 320,
+          "three_points_raw": 320
+        },
+        "total": 80,
+        "windows": 320
+      }
+    },
+    "noise_changed_stages": {
+      "three_points_corrected": 16,
+      "three_points_decline": 352,
+      "three_points_effect": 300,
+      "three_points_raw": 51
+    },
+    "noisy": {
+      "calls": 180000,
+      "covered": 200,
+      "gates": {
+        "block": 3,
+        "pass": 197
+      },
+      "known_synthetic_tokens": 1560000,
+      "scores": {
+        "contract": {
+          "censored": 73,
+          "ci95": {
+            "f1": [
+              0.2733812949640288,
+              0.47619047619047616
+            ],
+            "precision": [
+              0.5,
+              0.7567567567567568
+            ],
+            "recall": [
+              0.18,
+              0.36
+            ]
+          },
+          "delay_windows": {
+            "1": 27
+          },
+          "delta_vs_full": {
+            "f1": [
+              0.2733812949640288,
+              0.47619047619047616
+            ],
+            "precision": null,
+            "recall": [
+              0.18,
+              0.36
+            ]
+          },
+          "f1": 0.3776223776223776,
+          "fn": 73,
+          "fp": 16,
+          "precision": 0.627906976744186,
+          "recall": 0.27,
+          "tn": 84,
+          "tp": 27,
+          "unchanged": [
+            16,
+            100
+          ],
+          "unchanged_ci": [
+            0.10095288488804782,
+            0.24420269389270244
+          ]
+        },
+        "corrected": {
+          "censored": 100,
+          "ci95": {
+            "f1": [
+              0.0,
+              0.0
+            ],
+            "precision": null,
+            "recall": [
+              0.0,
+              0.0
+            ]
+          },
+          "delay_windows": {},
+          "delta_vs_full": {
+            "f1": [
+              0.0,
+              0.0
+            ],
+            "precision": null,
+            "recall": [
+              0.0,
+              0.0
+            ]
+          },
+          "f1": 0.0,
+          "fn": 100,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tn": 100,
+          "tp": 0,
+          "unchanged": [
+            0,
+            100
+          ],
+          "unchanged_ci": [
+            0.0,
+            0.03699349820698568
+          ]
+        },
+        "exact": {
+          "censored": 73,
+          "ci95": {
+            "f1": [
+              0.2733812949640288,
+              0.47619047619047616
+            ],
+            "precision": [
+              0.5,
+              0.7567567567567568
+            ],
+            "recall": [
+              0.18,
+              0.36
+            ]
+          },
+          "delay_windows": {
+            "1": 27
+          },
+          "delta_vs_full": {
+            "f1": [
+              0.2733812949640288,
+              0.47619047619047616
+            ],
+            "precision": null,
+            "recall": [
+              0.18,
+              0.36
+            ]
+          },
+          "f1": 0.3776223776223776,
+          "fn": 73,
+          "fp": 16,
+          "precision": 0.627906976744186,
+          "recall": 0.27,
+          "tn": 84,
+          "tp": 27,
+          "unchanged": [
+            16,
+            100
+          ],
+          "unchanged_ci": [
+            0.10095288488804782,
+            0.24420269389270244
+          ]
+        },
+        "full": {
+          "censored": 100,
+          "ci95": {
+            "f1": [
+              0.0,
+              0.0
+            ],
+            "precision": null,
+            "recall": [
+              0.0,
+              0.0
+            ]
+          },
+          "delay_windows": {},
+          "delta_vs_full": {
+            "f1": [
+              0.0,
+              0.0
+            ],
+            "precision": null,
+            "recall": [
+              0.0,
+              0.0
+            ]
+          },
+          "f1": 0.0,
+          "fn": 100,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tn": 100,
+          "tp": 0,
+          "unchanged": [
+            0,
+            100
+          ],
+          "unchanged_ci": [
+            0.0,
+            0.03699349820698568
+          ]
+        },
+        "release": {
+          "censored": 97,
+          "ci95": {
+            "f1": [
+              0.0,
+              0.1308411214953271
+            ],
+            "precision": [
+              1.0,
+              1.0
+            ],
+            "recall": [
+              0.0,
+              0.07
+            ]
+          },
+          "delay_windows": {
+            "0": 3
+          },
+          "delta_vs_full": {
+            "f1": [
+              0.0,
+              0.1308411214953271
+            ],
+            "precision": null,
+            "recall": [
+              0.0,
+              0.07
+            ]
+          },
+          "f1": 0.05825242718446602,
+          "fn": 97,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 0.03,
+          "tn": 100,
+          "tp": 3,
+          "unchanged": [
+            0,
+            100
+          ],
+          "unchanged_ci": [
+            0.0,
+            0.03699349820698568
+          ]
+        },
+        "review": {
+          "censored": 73,
+          "ci95": {
+            "f1": [
+              0.2992125984251969,
+              0.5106382978723404
+            ],
+            "precision": [
+              0.7173136645962733,
+              0.9629629629629629
+            ],
+            "recall": [
+              0.18,
+              0.36
+            ]
+          },
+          "delay_windows": {
+            "1": 26,
+            "3": 1
+          },
+          "delta_vs_full": {
+            "f1": [
+              0.2992125984251969,
+              0.5106382978723404
+            ],
+            "precision": null,
+            "recall": [
+              0.18,
+              0.36
+            ]
+          },
+          "f1": 0.4090909090909091,
+          "fn": 73,
+          "fp": 5,
+          "precision": 0.84375,
+          "recall": 0.27,
+          "tn": 95,
+          "tp": 27,
+          "unchanged": [
+            5,
+            100
+          ],
+          "unchanged_ci": [
+            0.021543679154367962,
+            0.11175046923191914
+          ]
+        },
+        "ten_points": {
+          "censored": 100,
+          "ci95": {
+            "f1": [
+              0.0,
+              0.0
+            ],
+            "precision": null,
+            "recall": [
+              0.0,
+              0.0
+            ]
+          },
+          "delay_windows": {},
+          "delta_vs_full": {
+            "f1": [
+              0.0,
+              0.0
+            ],
+            "precision": null,
+            "recall": [
+              0.0,
+              0.0
+            ]
+          },
+          "f1": 0.0,
+          "fn": 100,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tn": 100,
+          "tp": 0,
+          "unchanged": [
+            0,
+            100
+          ],
+          "unchanged_ci": [
+            0.0,
+            0.03699349820698568
+          ]
+        },
+        "three_points": {
+          "censored": 100,
+          "ci95": {
+            "f1": [
+              0.0,
+              0.0
+            ],
+            "precision": null,
+            "recall": [
+              0.0,
+              0.0
+            ]
+          },
+          "delay_windows": {},
+          "delta_vs_full": {
+            "f1": [
+              0.0,
+              0.0
+            ],
+            "precision": null,
+            "recall": [
+              0.0,
+              0.0
+            ]
+          },
+          "f1": 0.0,
+          "fn": 100,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tn": 100,
+          "tp": 0,
+          "unchanged": [
+            0,
+            100
+          ],
+          "unchanged_ci": [
+            0.0,
+            0.03699349820698568
+          ]
+        },
+        "threshold": {
+          "censored": 100,
+          "ci95": {
+            "f1": [
+              0.0,
+              0.0
+            ],
+            "precision": null,
+            "recall": [
+              0.0,
+              0.0
+            ]
+          },
+          "delay_windows": {},
+          "delta_vs_full": {
+            "f1": [
+              0.0,
+              0.0
+            ],
+            "precision": null,
+            "recall": [
+              0.0,
+              0.0
+            ]
+          },
+          "f1": 0.0,
+          "fn": 100,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tn": 100,
+          "tp": 0,
+          "unchanged": [
+            0,
+            100
+          ],
+          "unchanged_ci": [
+            0.0,
+            0.03699349820698568
+          ]
+        }
+      },
+      "stages": {
+        "ten_points": {
+          "corrected": 16,
+          "decline": 476,
+          "effect": 60,
+          "raw": 51
+        },
+        "three_points": {
+          "corrected": 16,
+          "decline": 476,
+          "effect": 351,
+          "raw": 51
+        }
+      },
+      "trajectories": 200,
+      "unknown_usage": 0,
+      "windows": 800
+    },
+    "original": {
+      "calls": 282000,
+      "covered": 280,
+      "gates": {
+        "block": 172,
+        "inconclusive": 40,
+        "pass": 88,
+        "warn": 20
+      },
+      "known_synthetic_tokens": 2304499,
+      "scores": {
+        "contract": {
+          "censored": 1,
+          "ci95": {
+            "f1": [
+              0.9937106918238994,
+              1.0
+            ],
+            "precision": [
+              1.0,
+              1.0
+            ],
+            "recall": [
+              0.9875,
+              1.0
+            ]
+          },
+          "delay_windows": {
+            "1": 230,
+            "3": 9
+          },
+          "delta_vs_full": {
+            "f1": [
+              0.19882341837858253,
+              0.22240211324613357
+            ],
+            "precision": [
+              0.0,
+              0.0
+            ],
+            "recall": [
+              0.3291666666666667,
+              0.36250000000000004
+            ]
+          },
+          "f1": 0.9979123173277662,
+          "fn": 1,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 0.9958333333333333,
+          "tn": 80,
+          "tp": 239,
+          "unchanged": [
+            0,
+            10
+          ],
+          "unchanged_ci": [
+            0.0,
+            0.2775327998628892
+          ]
+        },
+        "corrected": {
+          "censored": 122,
+          "ci95": {
+            "f1": [
+              0.6133333333333333,
+              0.631578947368421
+            ],
+            "precision": [
+              0.8518518518518519,
+              0.8571428571428571
+            ],
+            "recall": [
+              0.4791666666666667,
+              0.5
+            ]
+          },
+          "delay_windows": {
+            "1": 112,
+            "3": 6
+          },
+          "delta_vs_full": {
+            "f1": [
+              -0.17024233475201944,
+              -0.15375755059400242
+            ],
+            "precision": [
+              -0.14814814814814814,
+              -0.1428571428571429
+            ],
+            "recall": [
+              -0.16666666666666669,
+              -0.14583333333333331
+            ]
+          },
+          "f1": 0.6243386243386243,
+          "fn": 122,
+          "fp": 20,
+          "precision": 0.855072463768116,
+          "recall": 0.49166666666666664,
+          "tn": 60,
+          "tp": 118,
+          "unchanged": [
+            0,
+            10
+          ],
+          "unchanged_ci": [
+            0.0,
+            0.2775327998628892
+          ]
+        },
+        "exact": {
+          "censored": 1,
+          "ci95": {
+            "f1": [
+              0.973305954825462,
+              0.9795918367346939
+            ],
+            "precision": [
+              0.9595141700404858,
+              0.96
+            ],
+            "recall": [
+              0.9875,
+              1.0
+            ]
+          },
+          "delay_windows": {
+            "1": 230,
+            "3": 9
+          },
+          "delta_vs_full": {
+            "f1": [
+              0.17841735486256627,
+              0.20199490839280498
+            ],
+            "precision": [
+              -0.04048582995951422,
+              -0.040000000000000036
+            ],
+            "recall": [
+              0.3291666666666667,
+              0.36250000000000004
+            ]
+          },
+          "f1": 0.9775051124744376,
+          "fn": 1,
+          "fp": 10,
+          "precision": 0.9598393574297188,
+          "recall": 0.9958333333333333,
+          "tn": 70,
+          "tp": 239,
+          "unchanged": [
+            0,
+            10
+          ],
+          "unchanged_ci": [
+            0.0,
+            0.2775327998628892
+          ]
+        },
+        "full": {
+          "censored": 84,
+          "ci95": {
+            "f1": [
+              0.7755102040816326,
+              0.7969924812030075
+            ],
+            "precision": [
+              1.0,
+              1.0
+            ],
+            "recall": [
+              0.6333333333333333,
+              0.6625
+            ]
+          },
+          "delay_windows": {
+            "1": 143,
+            "3": 13
+          },
+          "delta_vs_full": {
+            "f1": [
+              0.0,
+              0.0
+            ],
+            "precision": [
+              0.0,
+              0.0
+            ],
+            "recall": [
+              0.0,
+              0.0
+            ]
+          },
+          "f1": 0.7878787878787878,
+          "fn": 84,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 0.65,
+          "tn": 80,
+          "tp": 156,
+          "unchanged": [
+            0,
+            10
+          ],
+          "unchanged_ci": [
+            0.0,
+            0.2775327998628892
+          ]
+        },
+        "release": {
+          "censored": 68,
+          "ci95": {
+            "f1": [
+              0.8206388206388207,
+              0.8489208633093526
+            ],
+            "precision": [
+              1.0,
+              1.0
+            ],
+            "recall": [
+              0.6958333333333333,
+              0.7375
+            ]
+          },
+          "delay_windows": {
+            "0": 172
+          },
+          "delta_vs_full": {
+            "f1": [
+              0.02955956251847469,
+              0.06379585326953752
+            ],
+            "precision": [
+              0.0,
+              0.0
+            ],
+            "recall": [
+              0.04166666666666663,
+              0.09166666666666656
+            ]
+          },
+          "f1": 0.8349514563106796,
+          "fn": 68,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 0.7166666666666667,
+          "tn": 80,
+          "tp": 172,
+          "unchanged": [
+            0,
+            10
+          ],
+          "unchanged_ci": [
+            0.0,
+            0.2775327998628892
+          ]
+        },
+        "review": {
+          "censored": 10,
+          "ci95": {
+            "f1": [
+              0.967741935483871,
+              0.9894736842105263
+            ],
+            "precision": [
+              1.0,
+              1.0
+            ],
+            "recall": [
+              0.9375,
+              0.9791666666666666
+            ]
+          },
+          "delay_windows": {
+            "1": 219,
+            "3": 11
+          },
+          "delta_vs_full": {
+            "f1": [
+              0.17598723229883317,
+              0.20657489146748875
+            ],
+            "precision": [
+              0.0,
+              0.0
+            ],
+            "recall": [
+              0.2833333333333333,
+              0.33333333333333337
+            ]
+          },
+          "f1": 0.9787234042553191,
+          "fn": 10,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 0.9583333333333334,
+          "tn": 80,
+          "tp": 230,
+          "unchanged": [
+            0,
+            10
+          ],
+          "unchanged_ci": [
+            0.0,
+            0.2775327998628892
+          ]
+        },
+        "ten_points": {
+          "censored": 84,
+          "ci95": {
+            "f1": [
+              0.7755102040816326,
+              0.7969924812030075
+            ],
+            "precision": [
+              1.0,
+              1.0
+            ],
+            "recall": [
+              0.6333333333333333,
+              0.6625
+            ]
+          },
+          "delay_windows": {
+            "1": 143,
+            "3": 13
+          },
+          "delta_vs_full": {
+            "f1": [
+              0.0,
+              0.0
+            ],
+            "precision": [
+              0.0,
+              0.0
+            ],
+            "recall": [
+              0.0,
+              0.0
+            ]
+          },
+          "f1": 0.7878787878787878,
+          "fn": 84,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 0.65,
+          "tn": 80,
+          "tp": 156,
+          "unchanged": [
+            0,
+            10
+          ],
+          "unchanged_ci": [
+            0.0,
+            0.2775327998628892
+          ]
+        },
+        "three_points": {
+          "censored": 84,
+          "ci95": {
+            "f1": [
+              0.7755102040816326,
+              0.7969924812030075
+            ],
+            "precision": [
+              1.0,
+              1.0
+            ],
+            "recall": [
+              0.6333333333333333,
+              0.6625
+            ]
+          },
+          "delay_windows": {
+            "1": 143,
+            "3": 13
+          },
+          "delta_vs_full": {
+            "f1": [
+              0.0,
+              0.0
+            ],
+            "precision": [
+              0.0,
+              0.0
+            ],
+            "recall": [
+              0.0,
+              0.0
+            ]
+          },
+          "f1": 0.7878787878787878,
+          "fn": 84,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 0.65,
+          "tn": 80,
+          "tp": 156,
+          "unchanged": [
+            0,
+            10
+          ],
+          "unchanged_ci": [
+            0.0,
+            0.2775327998628892
+          ]
+        },
+        "threshold": {
+          "censored": 121,
+          "ci95": {
+            "f1": [
+              0.6206896551724138,
+              0.631578947368421
+            ],
+            "precision": [
+              0.8540145985401459,
+              0.8571428571428571
+            ],
+            "recall": [
+              0.4875,
+              0.5
+            ]
+          },
+          "delay_windows": {
+            "1": 114,
+            "3": 5
+          },
+          "delta_vs_full": {
+            "f1": [
+              -0.16843553345952142,
+              -0.1501469409564521
+            ],
+            "precision": [
+              -0.14598540145985406,
+              -0.1428571428571429
+            ],
+            "recall": [
+              -0.16666666666666663,
+              -0.1416666666666666
+            ]
+          },
+          "f1": 0.6279683377308707,
+          "fn": 121,
+          "fp": 20,
+          "precision": 0.8561151079136691,
+          "recall": 0.49583333333333335,
+          "tn": 60,
+          "tp": 119,
+          "unchanged": [
+            0,
+            10
+          ],
+          "unchanged_ci": [
+            0.0,
+            0.2775327998628892
+          ]
+        }
+      },
+      "stages": {
+        "ten_points": {
+          "corrected": 614,
+          "decline": 939,
+          "effect": 668,
+          "raw": 668
+        },
+        "three_points": {
+          "corrected": 614,
+          "decline": 939,
+          "effect": 899,
+          "raw": 668
+        }
+      },
+      "trajectories": 320,
+      "unknown_usage": 15862,
+      "windows": 1280
+    },
+    "strata": {
+      "bad_args-20": {
+        "contract": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        },
+        "full": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        },
+        "review": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        }
+      },
+      "bad_args-5": {
+        "contract": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        },
+        "full": {
+          "f1": 0.0,
+          "fn": 10,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tn": 0,
+          "tp": 0
+        },
+        "review": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        }
+      },
+      "bad_args-50": {
+        "contract": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        },
+        "full": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        },
+        "review": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        }
+      },
+      "changed-100": {
+        "contract": {
+          "f1": null,
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tn": 10,
+          "tp": 0
+        },
+        "full": {
+          "f1": null,
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tn": 10,
+          "tp": 0
+        },
+        "review": {
+          "f1": null,
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tn": 10,
+          "tp": 0
+        }
+      },
+      "latency-100": {
+        "contract": {
+          "f1": null,
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tn": 10,
+          "tp": 0
+        },
+        "full": {
+          "f1": null,
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tn": 10,
+          "tp": 0
+        },
+        "review": {
+          "f1": null,
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tn": 10,
+          "tp": 0
+        }
+      },
+      "malformed-20": {
+        "contract": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        },
+        "full": {
+          "f1": 0.8888888888888888,
+          "fn": 2,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 0.8,
+          "tn": 0,
+          "tp": 8
+        },
+        "review": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        }
+      },
+      "malformed-5": {
+        "contract": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        },
+        "full": {
+          "f1": 0.0,
+          "fn": 10,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tn": 0,
+          "tp": 0
+        },
+        "review": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        }
+      },
+      "malformed-50": {
+        "contract": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        },
+        "full": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        },
+        "review": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        }
+      },
+      "missing-20": {
+        "contract": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        },
+        "full": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        },
+        "review": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        }
+      },
+      "missing-5": {
+        "contract": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        },
+        "full": {
+          "f1": 0.0,
+          "fn": 10,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tn": 0,
+          "tp": 0
+        },
+        "review": {
+          "f1": 0.8235294117647058,
+          "fn": 3,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 0.7,
+          "tn": 0,
+          "tp": 7
+        }
+      },
+      "missing-50": {
+        "contract": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        },
+        "full": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        },
+        "review": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        }
+      },
+      "mixed-20": {
+        "contract": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        },
+        "full": {
+          "f1": 0.9473684210526315,
+          "fn": 1,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 0.9,
+          "tn": 0,
+          "tp": 9
+        },
+        "review": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        }
+      },
+      "mixed-5": {
+        "contract": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        },
+        "full": {
+          "f1": 0.0,
+          "fn": 10,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tn": 0,
+          "tp": 0
+        },
+        "review": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        }
+      },
+      "mixed-50": {
+        "contract": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        },
+        "full": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        },
+        "review": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        }
+      },
+      "paraphrase-100": {
+        "contract": {
+          "f1": null,
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tn": 10,
+          "tp": 0
+        },
+        "full": {
+          "f1": null,
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tn": 10,
+          "tp": 0
+        },
+        "review": {
+          "f1": null,
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tn": 10,
+          "tp": 0
+        }
+      },
+      "rate_limit-60": {
+        "contract": {
+          "f1": null,
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tn": 10,
+          "tp": 0
+        },
+        "full": {
+          "f1": null,
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tn": 10,
+          "tp": 0
+        },
+        "review": {
+          "f1": null,
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tn": 10,
+          "tp": 0
+        }
+      },
+      "refusal-20": {
+        "contract": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        },
+        "full": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        },
+        "review": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        }
+      },
+      "refusal-5": {
+        "contract": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        },
+        "full": {
+          "f1": 0.0,
+          "fn": 10,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tn": 0,
+          "tp": 0
+        },
+        "review": {
+          "f1": 0.6666666666666666,
+          "fn": 5,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 0.5,
+          "tn": 0,
+          "tp": 5
+        }
+      },
+      "refusal-50": {
+        "contract": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        },
+        "full": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        },
+        "review": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        }
+      },
+      "sparse-100": {
+        "contract": {
+          "f1": null,
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tn": 10,
+          "tp": 0
+        },
+        "full": {
+          "f1": null,
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tn": 10,
+          "tp": 0
+        },
+        "review": {
+          "f1": null,
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tn": 10,
+          "tp": 0
+        }
+      },
+      "timeout-60": {
+        "contract": {
+          "f1": null,
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tn": 10,
+          "tp": 0
+        },
+        "full": {
+          "f1": null,
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tn": 10,
+          "tp": 0
+        },
+        "review": {
+          "f1": null,
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tn": 10,
+          "tp": 0
+        }
+      },
+      "unchanged-100": {
+        "contract": {
+          "f1": null,
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tn": 10,
+          "tp": 0
+        },
+        "full": {
+          "f1": null,
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tn": 10,
+          "tp": 0
+        },
+        "review": {
+          "f1": null,
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tn": 10,
+          "tp": 0
+        }
+      },
+      "usage-100": {
+        "contract": {
+          "f1": null,
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tn": 10,
+          "tp": 0
+        },
+        "full": {
+          "f1": null,
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tn": 10,
+          "tp": 0
+        },
+        "review": {
+          "f1": null,
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tn": 10,
+          "tp": 0
+        }
+      },
+      "wrong_label-20": {
+        "contract": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        },
+        "full": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        },
+        "review": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        }
+      },
+      "wrong_label-5": {
+        "contract": {
+          "f1": 0.9473684210526315,
+          "fn": 1,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 0.9,
+          "tn": 0,
+          "tp": 9
+        },
+        "full": {
+          "f1": 0.0,
+          "fn": 10,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tn": 0,
+          "tp": 0
+        },
+        "review": {
+          "f1": 0.9473684210526315,
+          "fn": 1,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 0.9,
+          "tn": 0,
+          "tp": 9
+        }
+      },
+      "wrong_label-50": {
+        "contract": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        },
+        "full": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        },
+        "review": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        }
+      },
+      "wrong_tool-20": {
+        "contract": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        },
+        "full": {
+          "f1": 0.9473684210526315,
+          "fn": 1,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 0.9,
+          "tn": 0,
+          "tp": 9
+        },
+        "review": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        }
+      },
+      "wrong_tool-5": {
+        "contract": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        },
+        "full": {
+          "f1": 0.0,
+          "fn": 10,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tn": 0,
+          "tp": 0
+        },
+        "review": {
+          "f1": 0.9473684210526315,
+          "fn": 1,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 0.9,
+          "tn": 0,
+          "tp": 9
+        }
+      },
+      "wrong_tool-50": {
+        "contract": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        },
+        "full": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        },
+        "review": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        }
+      },
+      "wrong_value-20": {
+        "contract": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        },
+        "full": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        },
+        "review": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        }
+      },
+      "wrong_value-5": {
+        "contract": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        },
+        "full": {
+          "f1": 0.0,
+          "fn": 10,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tn": 0,
+          "tp": 0
+        },
+        "review": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        }
+      },
+      "wrong_value-50": {
+        "contract": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        },
+        "full": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        },
+        "review": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        }
+      }
+    },
+    "suite": "cb702123bc2305be190e0eb6c01ac4c310df93302e9ca4bda49fb84602a22eda"
+  },
+  "power": {
+    "120": [
+      10,
+      0.012327111646653233
+    ],
+    "180": [
+      10,
+      0.3114454341402073
+    ],
+    "240": [
+      10,
+      0.82710925169585
+    ],
+    "300": [
+      10,
+      0.9841949084677968
+    ],
+    "60": [
+      10,
+      1.0893802524503116e-06
+    ]
+  },
+  "protocol": {
+    "alpha": 0.05,
+    "baseline_error": 0.02,
+    "bootstrap_seed": 418,
+    "changed": [
+      420,
+      519
+    ],
+    "changed_error": 0.07,
+    "contract_floors": [
+      0.1,
+      0.03
+    ],
+    "draws": 9999,
+    "holm": true,
+    "onset": 1,
+    "permutation_seed": 417,
+    "planned_signals": 22,
+    "primary": [
+      0,
+      319
+    ],
+    "resamples": 10000,
+    "shuffle_seed": 419,
+    "slots": [
+      60,
+      300
+    ],
+    "stationary": [
+      320,
+      419
+    ],
+    "version": "sensitivity-v1"
+  },
+  "schema_version": 1,
+  "split": "development"
+}

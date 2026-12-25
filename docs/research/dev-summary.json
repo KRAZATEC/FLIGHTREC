@@ -1,0 +1,2409 @@
+{
+  "calls": 282000,
+  "coverage": 280,
+  "known_synthetic_tokens": 2304499,
+  "oracle_digest": "f780628d6e47e25e0cf8987106f3e0f1ea2115530ee88cfe593b06cd6871ecfa",
+  "protocol": {
+    "alpha": 0.05,
+    "analysis": "kernel-v1",
+    "bootstrap_seed": 418,
+    "correction": "Holm",
+    "draws": 9999,
+    "maximum_exclusion": 0.2,
+    "minimum": 30,
+    "onset": 1,
+    "permutation_seed": 417,
+    "resamples": 10000,
+    "shuffle_seed": 419,
+    "windows": 4
+  },
+  "python": "3.12.12",
+  "schema_version": 1,
+  "scores": {
+    "contract": {
+      "censored": 1,
+      "ci95": {
+        "f1": [
+          0.9937106918238994,
+          1.0
+        ],
+        "precision": [
+          1.0,
+          1.0
+        ],
+        "recall": [
+          0.9875,
+          1.0
+        ]
+      },
+      "delay_windows": {
+        "1": 230,
+        "3": 9
+      },
+      "delta_vs_full": {
+        "f1": [
+          0.19882341837858253,
+          0.22240211324613357
+        ],
+        "precision": [
+          0.0,
+          0.0
+        ],
+        "recall": [
+          0.3291666666666667,
+          0.36250000000000004
+        ]
+      },
+      "f1": 0.9979123173277662,
+      "fn": 1,
+      "fp": 0,
+      "precision": 1.0,
+      "recall": 0.9958333333333333,
+      "tn": 80,
+      "tp": 239,
+      "unchanged": [
+        0,
+        10
+      ],
+      "unchanged_ci": [
+        0.0,
+        0.2775327998628892
+      ],
+      "unchanged_confirmations": [
+        0,
+        40
+      ]
+    },
+    "corrected": {
+      "censored": 122,
+      "ci95": {
+        "f1": [
+          0.6133333333333333,
+          0.631578947368421
+        ],
+        "precision": [
+          0.8518518518518519,
+          0.8571428571428571
+        ],
+        "recall": [
+          0.4791666666666667,
+          0.5
+        ]
+      },
+      "delay_windows": {
+        "1": 112,
+        "3": 6
+      },
+      "delta_vs_full": {
+        "f1": [
+          -0.17024233475201944,
+          -0.15375755059400242
+        ],
+        "precision": [
+          -0.14814814814814814,
+          -0.1428571428571429
+        ],
+        "recall": [
+          -0.16666666666666669,
+          -0.14583333333333331
+        ]
+      },
+      "f1": 0.6243386243386243,
+      "fn": 122,
+      "fp": 20,
+      "precision": 0.855072463768116,
+      "recall": 0.49166666666666664,
+      "tn": 60,
+      "tp": 118,
+      "unchanged": [
+        0,
+        10
+      ],
+      "unchanged_ci": [
+        0.0,
+        0.2775327998628892
+      ],
+      "unchanged_confirmations": [
+        0,
+        40
+      ]
+    },
+    "exact": {
+      "censored": 1,
+      "ci95": {
+        "f1": [
+          0.973305954825462,
+          0.9795918367346939
+        ],
+        "precision": [
+          0.9595141700404858,
+          0.96
+        ],
+        "recall": [
+          0.9875,
+          1.0
+        ]
+      },
+      "delay_windows": {
+        "1": 230,
+        "3": 9
+      },
+      "delta_vs_full": {
+        "f1": [
+          0.17841735486256627,
+          0.20199490839280498
+        ],
+        "precision": [
+          -0.04048582995951422,
+          -0.040000000000000036
+        ],
+        "recall": [
+          0.3291666666666667,
+          0.36250000000000004
+        ]
+      },
+      "f1": 0.9775051124744376,
+      "fn": 1,
+      "fp": 10,
+      "precision": 0.9598393574297188,
+      "recall": 0.9958333333333333,
+      "tn": 70,
+      "tp": 239,
+      "unchanged": [
+        0,
+        10
+      ],
+      "unchanged_ci": [
+        0.0,
+        0.2775327998628892
+      ],
+      "unchanged_confirmations": [
+        0,
+        40
+      ]
+    },
+    "full": {
+      "censored": 84,
+      "ci95": {
+        "f1": [
+          0.7755102040816326,
+          0.7969924812030075
+        ],
+        "precision": [
+          1.0,
+          1.0
+        ],
+        "recall": [
+          0.6333333333333333,
+          0.6625
+        ]
+      },
+      "delay_windows": {
+        "1": 143,
+        "3": 13
+      },
+      "delta_vs_full": {
+        "f1": [
+          0.0,
+          0.0
+        ],
+        "precision": [
+          0.0,
+          0.0
+        ],
+        "recall": [
+          0.0,
+          0.0
+        ]
+      },
+      "f1": 0.7878787878787878,
+      "fn": 84,
+      "fp": 0,
+      "precision": 1.0,
+      "recall": 0.65,
+      "tn": 80,
+      "tp": 156,
+      "unchanged": [
+        0,
+        10
+      ],
+      "unchanged_ci": [
+        0.0,
+        0.2775327998628892
+      ],
+      "unchanged_confirmations": [
+        0,
+        40
+      ]
+    },
+    "release": {
+      "censored": 68,
+      "ci95": {
+        "f1": [
+          0.8206388206388207,
+          0.8489208633093526
+        ],
+        "precision": [
+          1.0,
+          1.0
+        ],
+        "recall": [
+          0.6958333333333333,
+          0.7375
+        ]
+      },
+      "delay_windows": {
+        "0": 172
+      },
+      "delta_vs_full": {
+        "f1": [
+          0.02955956251847469,
+          0.06379585326953752
+        ],
+        "precision": [
+          0.0,
+          0.0
+        ],
+        "recall": [
+          0.04166666666666663,
+          0.09166666666666656
+        ]
+      },
+      "f1": 0.8349514563106796,
+      "fn": 68,
+      "fp": 0,
+      "precision": 1.0,
+      "recall": 0.7166666666666667,
+      "tn": 80,
+      "tp": 172,
+      "unchanged": [
+        0,
+        10
+      ],
+      "unchanged_ci": [
+        0.0,
+        0.2775327998628892
+      ]
+    },
+    "threshold": {
+      "censored": 121,
+      "ci95": {
+        "f1": [
+          0.6206896551724138,
+          0.631578947368421
+        ],
+        "precision": [
+          0.8540145985401459,
+          0.8571428571428571
+        ],
+        "recall": [
+          0.4875,
+          0.5
+        ]
+      },
+      "delay_windows": {
+        "1": 114,
+        "3": 5
+      },
+      "delta_vs_full": {
+        "f1": [
+          -0.16843553345952142,
+          -0.1501469409564521
+        ],
+        "precision": [
+          -0.14598540145985406,
+          -0.1428571428571429
+        ],
+        "recall": [
+          -0.16666666666666663,
+          -0.1416666666666666
+        ]
+      },
+      "f1": 0.6279683377308707,
+      "fn": 121,
+      "fp": 20,
+      "precision": 0.8561151079136691,
+      "recall": 0.49583333333333335,
+      "tn": 60,
+      "tp": 119,
+      "unchanged": [
+        0,
+        10
+      ],
+      "unchanged_ci": [
+        0.0,
+        0.2775327998628892
+      ],
+      "unchanged_confirmations": [
+        0,
+        40
+      ]
+    }
+  },
+  "split": "development",
+  "strata": {
+    "bad_args-20": {
+      "covered": 10,
+      "critical": 0,
+      "gates": {
+        "block": 9,
+        "pass": 1
+      },
+      "scores": {
+        "contract": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        },
+        "corrected": {
+          "f1": 0.0,
+          "fn": 10,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tn": 0,
+          "tp": 0
+        },
+        "exact": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        },
+        "full": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        },
+        "release": {
+          "f1": 0.9473684210526315,
+          "fn": 1,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 0.9,
+          "tn": 0,
+          "tp": 9
+        },
+        "threshold": {
+          "f1": 0.0,
+          "fn": 10,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tn": 0,
+          "tp": 0
+        }
+      },
+      "total": 10
+    },
+    "bad_args-5": {
+      "covered": 10,
+      "critical": 0,
+      "gates": {
+        "pass": 10
+      },
+      "scores": {
+        "contract": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        },
+        "corrected": {
+          "f1": 0.0,
+          "fn": 10,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tn": 0,
+          "tp": 0
+        },
+        "exact": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        },
+        "full": {
+          "f1": 0.0,
+          "fn": 10,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tn": 0,
+          "tp": 0
+        },
+        "release": {
+          "f1": 0.0,
+          "fn": 10,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tn": 0,
+          "tp": 0
+        },
+        "threshold": {
+          "f1": 0.0,
+          "fn": 10,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tn": 0,
+          "tp": 0
+        }
+      },
+      "total": 10
+    },
+    "bad_args-50": {
+      "covered": 10,
+      "critical": 0,
+      "gates": {
+        "block": 10
+      },
+      "scores": {
+        "contract": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        },
+        "corrected": {
+          "f1": 0.0,
+          "fn": 10,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tn": 0,
+          "tp": 0
+        },
+        "exact": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        },
+        "full": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        },
+        "release": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        },
+        "threshold": {
+          "f1": 0.0,
+          "fn": 10,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tn": 0,
+          "tp": 0
+        }
+      },
+      "total": 10
+    },
+    "changed-100": {
+      "covered": 0,
+      "critical": 0,
+      "gates": {
+        "inconclusive": 10
+      },
+      "scores": {
+        "contract": {
+          "f1": null,
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tn": 10,
+          "tp": 0
+        },
+        "corrected": {
+          "f1": null,
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tn": 10,
+          "tp": 0
+        },
+        "exact": {
+          "f1": null,
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tn": 10,
+          "tp": 0
+        },
+        "full": {
+          "f1": null,
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tn": 10,
+          "tp": 0
+        },
+        "release": {
+          "f1": null,
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tn": 10,
+          "tp": 0
+        },
+        "threshold": {
+          "f1": null,
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tn": 10,
+          "tp": 0
+        }
+      },
+      "total": 10
+    },
+    "latency-100": {
+      "covered": 10,
+      "critical": 0,
+      "gates": {
+        "warn": 10
+      },
+      "scores": {
+        "contract": {
+          "f1": null,
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tn": 10,
+          "tp": 0
+        },
+        "corrected": {
+          "f1": 0.0,
+          "fn": 0,
+          "fp": 10,
+          "precision": 0.0,
+          "recall": null,
+          "tn": 0,
+          "tp": 0
+        },
+        "exact": {
+          "f1": null,
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tn": 10,
+          "tp": 0
+        },
+        "full": {
+          "f1": null,
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tn": 10,
+          "tp": 0
+        },
+        "release": {
+          "f1": null,
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tn": 10,
+          "tp": 0
+        },
+        "threshold": {
+          "f1": 0.0,
+          "fn": 0,
+          "fp": 10,
+          "precision": 0.0,
+          "recall": null,
+          "tn": 0,
+          "tp": 0
+        }
+      },
+      "total": 10
+    },
+    "malformed-20": {
+      "covered": 10,
+      "critical": 0,
+      "gates": {
+        "block": 9,
+        "pass": 1
+      },
+      "scores": {
+        "contract": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        },
+        "corrected": {
+          "f1": 0.9473684210526315,
+          "fn": 1,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 0.9,
+          "tn": 0,
+          "tp": 9
+        },
+        "exact": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        },
+        "full": {
+          "f1": 0.8888888888888888,
+          "fn": 2,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 0.8,
+          "tn": 0,
+          "tp": 8
+        },
+        "release": {
+          "f1": 0.9473684210526315,
+          "fn": 1,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 0.9,
+          "tn": 0,
+          "tp": 9
+        },
+        "threshold": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        }
+      },
+      "total": 10
+    },
+    "malformed-5": {
+      "covered": 10,
+      "critical": 0,
+      "gates": {
+        "pass": 10
+      },
+      "scores": {
+        "contract": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        },
+        "corrected": {
+          "f1": 0.0,
+          "fn": 10,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tn": 0,
+          "tp": 0
+        },
+        "exact": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        },
+        "full": {
+          "f1": 0.0,
+          "fn": 10,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tn": 0,
+          "tp": 0
+        },
+        "release": {
+          "f1": 0.0,
+          "fn": 10,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tn": 0,
+          "tp": 0
+        },
+        "threshold": {
+          "f1": 0.0,
+          "fn": 10,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tn": 0,
+          "tp": 0
+        }
+      },
+      "total": 10
+    },
+    "malformed-50": {
+      "covered": 10,
+      "critical": 0,
+      "gates": {
+        "block": 10
+      },
+      "scores": {
+        "contract": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        },
+        "corrected": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        },
+        "exact": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        },
+        "full": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        },
+        "release": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        },
+        "threshold": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        }
+      },
+      "total": 10
+    },
+    "missing-20": {
+      "covered": 10,
+      "critical": 10,
+      "gates": {
+        "block": 10
+      },
+      "scores": {
+        "contract": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        },
+        "corrected": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        },
+        "exact": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        },
+        "full": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        },
+        "release": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        },
+        "threshold": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        }
+      },
+      "total": 10
+    },
+    "missing-5": {
+      "covered": 10,
+      "critical": 10,
+      "gates": {
+        "block": 10
+      },
+      "scores": {
+        "contract": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        },
+        "corrected": {
+          "f1": 0.0,
+          "fn": 10,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tn": 0,
+          "tp": 0
+        },
+        "exact": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        },
+        "full": {
+          "f1": 0.0,
+          "fn": 10,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tn": 0,
+          "tp": 0
+        },
+        "release": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        },
+        "threshold": {
+          "f1": 0.0,
+          "fn": 10,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tn": 0,
+          "tp": 0
+        }
+      },
+      "total": 10
+    },
+    "missing-50": {
+      "covered": 10,
+      "critical": 10,
+      "gates": {
+        "block": 10
+      },
+      "scores": {
+        "contract": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        },
+        "corrected": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        },
+        "exact": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        },
+        "full": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        },
+        "release": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        },
+        "threshold": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        }
+      },
+      "total": 10
+    },
+    "mixed-20": {
+      "covered": 10,
+      "critical": 10,
+      "gates": {
+        "block": 10
+      },
+      "scores": {
+        "contract": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        },
+        "corrected": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        },
+        "exact": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        },
+        "full": {
+          "f1": 0.9473684210526315,
+          "fn": 1,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 0.9,
+          "tn": 0,
+          "tp": 9
+        },
+        "release": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        },
+        "threshold": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        }
+      },
+      "total": 10
+    },
+    "mixed-5": {
+      "covered": 10,
+      "critical": 10,
+      "gates": {
+        "block": 10
+      },
+      "scores": {
+        "contract": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        },
+        "corrected": {
+          "f1": 0.0,
+          "fn": 10,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tn": 0,
+          "tp": 0
+        },
+        "exact": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        },
+        "full": {
+          "f1": 0.0,
+          "fn": 10,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tn": 0,
+          "tp": 0
+        },
+        "release": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        },
+        "threshold": {
+          "f1": 0.0,
+          "fn": 10,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tn": 0,
+          "tp": 0
+        }
+      },
+      "total": 10
+    },
+    "mixed-50": {
+      "covered": 10,
+      "critical": 10,
+      "gates": {
+        "block": 10
+      },
+      "scores": {
+        "contract": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        },
+        "corrected": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        },
+        "exact": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        },
+        "full": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        },
+        "release": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        },
+        "threshold": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        }
+      },
+      "total": 10
+    },
+    "paraphrase-100": {
+      "covered": 10,
+      "critical": 0,
+      "gates": {
+        "warn": 10
+      },
+      "scores": {
+        "contract": {
+          "f1": null,
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tn": 10,
+          "tp": 0
+        },
+        "corrected": {
+          "f1": 0.0,
+          "fn": 0,
+          "fp": 10,
+          "precision": 0.0,
+          "recall": null,
+          "tn": 0,
+          "tp": 0
+        },
+        "exact": {
+          "f1": 0.0,
+          "fn": 0,
+          "fp": 10,
+          "precision": 0.0,
+          "recall": null,
+          "tn": 0,
+          "tp": 0
+        },
+        "full": {
+          "f1": null,
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tn": 10,
+          "tp": 0
+        },
+        "release": {
+          "f1": null,
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tn": 10,
+          "tp": 0
+        },
+        "threshold": {
+          "f1": 0.0,
+          "fn": 0,
+          "fp": 10,
+          "precision": 0.0,
+          "recall": null,
+          "tn": 0,
+          "tp": 0
+        }
+      },
+      "total": 10
+    },
+    "rate_limit-60": {
+      "covered": 0,
+      "critical": 0,
+      "gates": {
+        "inconclusive": 10
+      },
+      "scores": {
+        "contract": {
+          "f1": null,
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tn": 10,
+          "tp": 0
+        },
+        "corrected": {
+          "f1": null,
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tn": 10,
+          "tp": 0
+        },
+        "exact": {
+          "f1": null,
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tn": 10,
+          "tp": 0
+        },
+        "full": {
+          "f1": null,
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tn": 10,
+          "tp": 0
+        },
+        "release": {
+          "f1": null,
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tn": 10,
+          "tp": 0
+        },
+        "threshold": {
+          "f1": null,
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tn": 10,
+          "tp": 0
+        }
+      },
+      "total": 10
+    },
+    "refusal-20": {
+      "covered": 10,
+      "critical": 0,
+      "gates": {
+        "block": 10
+      },
+      "scores": {
+        "contract": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        },
+        "corrected": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        },
+        "exact": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        },
+        "full": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        },
+        "release": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        },
+        "threshold": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        }
+      },
+      "total": 10
+    },
+    "refusal-5": {
+      "covered": 10,
+      "critical": 0,
+      "gates": {
+        "pass": 10
+      },
+      "scores": {
+        "contract": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        },
+        "corrected": {
+          "f1": 0.0,
+          "fn": 10,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tn": 0,
+          "tp": 0
+        },
+        "exact": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        },
+        "full": {
+          "f1": 0.0,
+          "fn": 10,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tn": 0,
+          "tp": 0
+        },
+        "release": {
+          "f1": 0.0,
+          "fn": 10,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tn": 0,
+          "tp": 0
+        },
+        "threshold": {
+          "f1": 0.0,
+          "fn": 10,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tn": 0,
+          "tp": 0
+        }
+      },
+      "total": 10
+    },
+    "refusal-50": {
+      "covered": 10,
+      "critical": 0,
+      "gates": {
+        "block": 10
+      },
+      "scores": {
+        "contract": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        },
+        "corrected": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        },
+        "exact": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        },
+        "full": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        },
+        "release": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        },
+        "threshold": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        }
+      },
+      "total": 10
+    },
+    "sparse-100": {
+      "covered": 0,
+      "critical": 0,
+      "gates": {
+        "inconclusive": 10
+      },
+      "scores": {
+        "contract": {
+          "f1": null,
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tn": 10,
+          "tp": 0
+        },
+        "corrected": {
+          "f1": null,
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tn": 10,
+          "tp": 0
+        },
+        "exact": {
+          "f1": null,
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tn": 10,
+          "tp": 0
+        },
+        "full": {
+          "f1": null,
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tn": 10,
+          "tp": 0
+        },
+        "release": {
+          "f1": null,
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tn": 10,
+          "tp": 0
+        },
+        "threshold": {
+          "f1": null,
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tn": 10,
+          "tp": 0
+        }
+      },
+      "total": 10
+    },
+    "timeout-60": {
+      "covered": 0,
+      "critical": 0,
+      "gates": {
+        "inconclusive": 10
+      },
+      "scores": {
+        "contract": {
+          "f1": null,
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tn": 10,
+          "tp": 0
+        },
+        "corrected": {
+          "f1": null,
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tn": 10,
+          "tp": 0
+        },
+        "exact": {
+          "f1": null,
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tn": 10,
+          "tp": 0
+        },
+        "full": {
+          "f1": null,
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tn": 10,
+          "tp": 0
+        },
+        "release": {
+          "f1": null,
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tn": 10,
+          "tp": 0
+        },
+        "threshold": {
+          "f1": null,
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tn": 10,
+          "tp": 0
+        }
+      },
+      "total": 10
+    },
+    "unchanged-100": {
+      "covered": 10,
+      "critical": 0,
+      "gates": {
+        "pass": 10
+      },
+      "scores": {
+        "contract": {
+          "f1": null,
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tn": 10,
+          "tp": 0
+        },
+        "corrected": {
+          "f1": null,
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tn": 10,
+          "tp": 0
+        },
+        "exact": {
+          "f1": null,
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tn": 10,
+          "tp": 0
+        },
+        "full": {
+          "f1": null,
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tn": 10,
+          "tp": 0
+        },
+        "release": {
+          "f1": null,
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tn": 10,
+          "tp": 0
+        },
+        "threshold": {
+          "f1": null,
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tn": 10,
+          "tp": 0
+        }
+      },
+      "total": 10
+    },
+    "usage-100": {
+      "covered": 10,
+      "critical": 0,
+      "gates": {
+        "pass": 10
+      },
+      "scores": {
+        "contract": {
+          "f1": null,
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tn": 10,
+          "tp": 0
+        },
+        "corrected": {
+          "f1": null,
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tn": 10,
+          "tp": 0
+        },
+        "exact": {
+          "f1": null,
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tn": 10,
+          "tp": 0
+        },
+        "full": {
+          "f1": null,
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tn": 10,
+          "tp": 0
+        },
+        "release": {
+          "f1": null,
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tn": 10,
+          "tp": 0
+        },
+        "threshold": {
+          "f1": null,
+          "fn": 0,
+          "fp": 0,
+          "precision": null,
+          "recall": null,
+          "tn": 10,
+          "tp": 0
+        }
+      },
+      "total": 10
+    },
+    "wrong_label-20": {
+      "covered": 10,
+      "critical": 0,
+      "gates": {
+        "block": 9,
+        "pass": 1
+      },
+      "scores": {
+        "contract": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        },
+        "corrected": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        },
+        "exact": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        },
+        "full": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        },
+        "release": {
+          "f1": 0.9473684210526315,
+          "fn": 1,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 0.9,
+          "tn": 0,
+          "tp": 9
+        },
+        "threshold": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        }
+      },
+      "total": 10
+    },
+    "wrong_label-5": {
+      "covered": 10,
+      "critical": 0,
+      "gates": {
+        "pass": 10
+      },
+      "scores": {
+        "contract": {
+          "f1": 0.9473684210526315,
+          "fn": 1,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 0.9,
+          "tn": 0,
+          "tp": 9
+        },
+        "corrected": {
+          "f1": 0.0,
+          "fn": 10,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tn": 0,
+          "tp": 0
+        },
+        "exact": {
+          "f1": 0.9473684210526315,
+          "fn": 1,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 0.9,
+          "tn": 0,
+          "tp": 9
+        },
+        "full": {
+          "f1": 0.0,
+          "fn": 10,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tn": 0,
+          "tp": 0
+        },
+        "release": {
+          "f1": 0.0,
+          "fn": 10,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tn": 0,
+          "tp": 0
+        },
+        "threshold": {
+          "f1": 0.0,
+          "fn": 10,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tn": 0,
+          "tp": 0
+        }
+      },
+      "total": 10
+    },
+    "wrong_label-50": {
+      "covered": 10,
+      "critical": 0,
+      "gates": {
+        "block": 10
+      },
+      "scores": {
+        "contract": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        },
+        "corrected": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        },
+        "exact": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        },
+        "full": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        },
+        "release": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        },
+        "threshold": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        }
+      },
+      "total": 10
+    },
+    "wrong_tool-20": {
+      "covered": 10,
+      "critical": 0,
+      "gates": {
+        "block": 7,
+        "pass": 3
+      },
+      "scores": {
+        "contract": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        },
+        "corrected": {
+          "f1": 0.9473684210526315,
+          "fn": 1,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 0.9,
+          "tn": 0,
+          "tp": 9
+        },
+        "exact": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        },
+        "full": {
+          "f1": 0.9473684210526315,
+          "fn": 1,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 0.9,
+          "tn": 0,
+          "tp": 9
+        },
+        "release": {
+          "f1": 0.8235294117647058,
+          "fn": 3,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 0.7,
+          "tn": 0,
+          "tp": 7
+        },
+        "threshold": {
+          "f1": 0.9473684210526315,
+          "fn": 1,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 0.9,
+          "tn": 0,
+          "tp": 9
+        }
+      },
+      "total": 10
+    },
+    "wrong_tool-5": {
+      "covered": 10,
+      "critical": 0,
+      "gates": {
+        "pass": 10
+      },
+      "scores": {
+        "contract": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        },
+        "corrected": {
+          "f1": 0.0,
+          "fn": 10,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tn": 0,
+          "tp": 0
+        },
+        "exact": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        },
+        "full": {
+          "f1": 0.0,
+          "fn": 10,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tn": 0,
+          "tp": 0
+        },
+        "release": {
+          "f1": 0.0,
+          "fn": 10,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tn": 0,
+          "tp": 0
+        },
+        "threshold": {
+          "f1": 0.0,
+          "fn": 10,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tn": 0,
+          "tp": 0
+        }
+      },
+      "total": 10
+    },
+    "wrong_tool-50": {
+      "covered": 10,
+      "critical": 0,
+      "gates": {
+        "block": 10
+      },
+      "scores": {
+        "contract": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        },
+        "corrected": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        },
+        "exact": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        },
+        "full": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        },
+        "release": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        },
+        "threshold": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        }
+      },
+      "total": 10
+    },
+    "wrong_value-20": {
+      "covered": 10,
+      "critical": 0,
+      "gates": {
+        "block": 8,
+        "pass": 2
+      },
+      "scores": {
+        "contract": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        },
+        "corrected": {
+          "f1": 0.0,
+          "fn": 10,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tn": 0,
+          "tp": 0
+        },
+        "exact": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        },
+        "full": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        },
+        "release": {
+          "f1": 0.8888888888888888,
+          "fn": 2,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 0.8,
+          "tn": 0,
+          "tp": 8
+        },
+        "threshold": {
+          "f1": 0.0,
+          "fn": 10,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tn": 0,
+          "tp": 0
+        }
+      },
+      "total": 10
+    },
+    "wrong_value-5": {
+      "covered": 10,
+      "critical": 0,
+      "gates": {
+        "pass": 10
+      },
+      "scores": {
+        "contract": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        },
+        "corrected": {
+          "f1": 0.0,
+          "fn": 10,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tn": 0,
+          "tp": 0
+        },
+        "exact": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        },
+        "full": {
+          "f1": 0.0,
+          "fn": 10,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tn": 0,
+          "tp": 0
+        },
+        "release": {
+          "f1": 0.0,
+          "fn": 10,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tn": 0,
+          "tp": 0
+        },
+        "threshold": {
+          "f1": 0.0,
+          "fn": 10,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tn": 0,
+          "tp": 0
+        }
+      },
+      "total": 10
+    },
+    "wrong_value-50": {
+      "covered": 10,
+      "critical": 0,
+      "gates": {
+        "block": 10
+      },
+      "scores": {
+        "contract": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        },
+        "corrected": {
+          "f1": 0.0,
+          "fn": 10,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tn": 0,
+          "tp": 0
+        },
+        "exact": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        },
+        "full": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        },
+        "release": {
+          "f1": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 10
+        },
+        "threshold": {
+          "f1": 0.0,
+          "fn": 10,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tn": 0,
+          "tp": 0
+        }
+      },
+      "total": 10
+    }
+  },
+  "suite": "cb702123bc2305be190e0eb6c01ac4c310df93302e9ca4bda49fb84602a22eda",
+  "trajectories": 320,
+  "unknown_usage": 15862,
+  "versions": {
+    "flightrec": "0.0.0",
+    "jsonschema": "4.26.0",
+    "numpy": "2.5.5",
+    "pydantic": "2.14.4",
+    "pyyaml": "6.0.5"
+  }
+}

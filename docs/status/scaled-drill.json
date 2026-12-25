@@ -1,0 +1,48 @@
+{
+  "scale": {
+    "before_bytes": 15627955,
+    "seconds": 870.718000000008,
+    "after_bytes": 28153523,
+    "endpoints": 10,
+    "suites": 3,
+    "slots": 3000,
+    "workers": 4
+  },
+  "samples": 4080,
+  "p95_ms": 485.49269999784883,
+  "requests": 100,
+  "concurrency": 10,
+  "head": "7f4c7a6a3f885ed8a8cdf9c833e2a529b92add52305370920f24db05d528a572",
+  "backup_s": 1.3280000000086147,
+  "restore_s": 2.625,
+  "database_bytes": 26744499,
+  "restored": {
+    "head": "ed230d4ff15862970ce86a5211dd1802780d6af05df73a57a7991c7beb509146",
+    "integrity": "self_consistent",
+    "entries": 11,
+    "replay": "partial",
+    "scope": "retained_signals",
+    "decision": "block"
+  },
+  "demo": {
+    "project": "9033d3e3-b7a1-4ea2-abc7-5348e9c9005d",
+    "baseline": "959c5cce-4ebb-487a-877d-d4b19e070411",
+    "candidate": "74807f12-318d-4331-a678-41d4b31ca85d",
+    "incident": "63376c86-5c6b-40e4-ad0b-1d5436ad2dab",
+    "gates": {
+      "unchanged": "pass",
+      "paraphrase": "warn",
+      "mixed": "block"
+    },
+    "bundle": {
+      "head": "7b496f34bebe5c3be1949c45c5dd26c4b926cab3f87c0e8fba0d52a75e7f819c",
+      "integrity": "self_consistent",
+      "entries": 7,
+      "replay": "partial",
+      "scope": "retained_signals",
+      "decision": "block"
+    }
+  },
+  "browser_exit": 0,
+  "bundle": "demo-29aebe14.zip"
+}

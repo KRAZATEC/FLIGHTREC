@@ -1,0 +1,18 @@
+services:
+  postgres:
+    image: postgres:17-bookworm@sha256:b05ed042e6779f57c6a9b67eb475035c254a7ac8b6dfb1280491aa5bd83da3b8
+    environment:
+      POSTGRES_DB: flightrec_dev
+      POSTGRES_USER: flightrec
+      POSTGRES_PASSWORD: ${FLIGHTREC_DEV_PASSWORD:?set a random local password}
+    ports:
+      - "127.0.0.1:55432:5432"
+    volumes:
+      - flightrec-dev:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD", "pg_isready", "-U", "flightrec", "-d", "flightrec_dev"]
+      interval: 2s
+      timeout: 3s
+      retries: 30
+volumes:
+  flightrec-dev: {}

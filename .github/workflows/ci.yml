@@ -1,0 +1,51 @@
+name: FLIGHTREC checks
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  offline:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Install locked tooling and build
+        run: docker build -f infra/Dockerfile.check -t flightrec-check .
+      - name: Check without network
+        run: docker run --rm --network none flightrec-check
+      - name: Demonstrate synthetic controls
+        run: docker run --rm --network none flightrec-check .venv/bin/python -Im flightrec.benchmark demo
+      - name: Upgrade and test disposable PostgreSQL
+        run: python3 backend/integration.py --container
+      - name: Verify isolated production profile
+        shell: pwsh
+        run: ./infra/assurance.ps1
+
+  frontend:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Check dashboard
+        working-directory: frontend
+        run: |
+          node --version
+          npm ci
+          npm run lint
+          npm run build
+          npm run test
+          npm audit --audit-level high
+      - name: Runtime build
+        run: |
+          docker build -f infra/Dockerfile.runtime -t flightrec-runtime .
+          test "$(docker inspect -f '{{.Config.User}}' flightrec-runtime)" = "10001:10001"
+          docker run --network none --rm flightrec-runtime
+      - name: Container scan
+        run: |
+          docker save flightrec-runtime -o "$RUNNER_TEMP/flightrec.tar"
+          docker run --rm -v "$RUNNER_TEMP/flightrec.tar:/scan/runtime.tar:ro" \
+            aquasec/trivy:0.69.3@sha256:bcc376de8d77cfe086a917230e818dc9f8528e3c852f7b1aff648949b6258d1c \
+            image --scanners vuln --exit-code 1 --severity HIGH,CRITICAL --input /scan/runtime.tar

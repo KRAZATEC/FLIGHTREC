@@ -1,0 +1,51 @@
+{
+  "scale": {
+    "before_bytes": 15578803,
+    "seconds": 110.73500000000058,
+    "after_bytes": 26195635,
+    "endpoints": 10,
+    "suites": 3,
+    "slots": 3000,
+    "distinct_probes_per_suite": 100,
+    "workers": 4,
+    "unique_slots": 3000,
+    "distinct_ids": 3000
+  },
+  "samples": 4080,
+  "p95_ms": 290.0984000007156,
+  "requests": 100,
+  "concurrency": 10,
+  "head": "5f5c71ceac6189cb0526d893476e8bda90f3dff859a8b3c7325cddbd9f22c0fe",
+  "backup_s": 1.235000000000582,
+  "restore_s": 2.3590000000112923,
+  "database_bytes": 25138867,
+  "restored": {
+    "head": "c0e98c33a46eea23e179023e4f77a0d3e4f863db4beadeccc503c744671447cb",
+    "integrity": "self_consistent",
+    "entries": 11,
+    "replay": "partial",
+    "scope": "retained_signals",
+    "decision": "block"
+  },
+  "demo": {
+    "project": "23bb27b0-8170-4885-80ee-4db2602715c6",
+    "baseline": "4858dbc1-56ff-4bdc-aa15-00f0fee55958",
+    "candidate": "28c4ecc4-0517-4f9c-b0db-058ac7b70f9d",
+    "incident": "aacfa57d-8b20-42e9-a41c-dd7df059df42",
+    "gates": {
+      "unchanged": "pass",
+      "paraphrase": "warn",
+      "mixed": "block"
+    },
+    "bundle": {
+      "head": "ecb0b25d554120af82c21c18ed40d8f72a067c7b8dda0c54a0a4fe8bd2d663c3",
+      "integrity": "self_consistent",
+      "entries": 7,
+      "replay": "partial",
+      "scope": "retained_signals",
+      "decision": "block"
+    }
+  },
+  "browser_exit": 0,
+  "bundle": "demo-80892b8c.zip"
+}
