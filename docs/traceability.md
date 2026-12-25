@@ -6,7 +6,7 @@ the acceptance bullets in source order. See [Phase 0](status/phase-0.md) and [Ph
 | Phase and ID | Source | Verification | Status |
 |---|---|---|---|
 | 0 FND-01 | G0 acceptance 1, B4 | Fresh locked sync, installed version, smoke, unit command and wheel reinstall | Passed locally |
-| 0 FND-02 | G0 acceptance 2, B13 | check.py, test_foundation.py safe example, rejection and socket guard, workflow review | Local checks passed, hosted CI unrun |
+| 0 FND-02 | G0 acceptance 2, B13 | check.py, test_foundation.py safe example, rejection and socket guard, workflow review | Local checks and [hosted CI](https://github.com/KRAZATEC/FLIGHTREC/actions/runs/51766893307) passed on 09173a6 |
 | 0 FND-03 | G0 acceptance 3, B8/15 | Manual protocol and related-work review against scenarios, metrics, splits and citations | Design reviewed |
 | 0 FND-04 | G0 acceptance 4, B4/5/10/13/19 | Manual ADR 001–007, schemas, threat model, source and license review | Design reviewed |
 | 1 RES-01 | G1.1, B4/6 | Locked installation, socket guard, offline demo and test suite | Passed locally |

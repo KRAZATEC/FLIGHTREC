@@ -2,6 +2,9 @@
 
 ## Unreleased · Production acceptance
 
+- Added an interactive README with synthetic decision exercises, dashboard views and a sampling comparison.
+- Enabled manual GitHub Actions runs alongside push and pull request checks. Both jobs passed on the initial private push.
+
 - Added tested Nginx HTTPS proxy, distinct migration settings, encrypted backup and quarantine restore scripts.
 - Verified expiry at the 30-day boundary, corruption rejection and retention after restore.
 - See [external gates](docs/status/production-acceptance.md) and [ADR 015](docs/adrs/015-production-acceptance.md).

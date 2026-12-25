@@ -5,6 +5,8 @@
 [![FLIGHTREC checks](https://github.com/KRAZATEC/FLIGHTREC/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/KRAZATEC/FLIGHTREC/actions/workflows/ci.yml)
 [Apache-2.0](LICENSE) · [Security](SECURITY.md) · [Production checklist](docs/status/production-acceptance.md)
 
+[Inspect a run or start checks](https://github.com/KRAZATEC/FLIGHTREC/actions/workflows/ci.yml) · [Browse commits](https://github.com/KRAZATEC/FLIGHTREC/commits/main/)
+
 **Would you ship an endpoint that returns valid JSON but the wrong invoice number?**
 FLIGHTREC compares synthetic responses against an approved baseline, checks
 application contracts, and shows which workflows a regression could affect.

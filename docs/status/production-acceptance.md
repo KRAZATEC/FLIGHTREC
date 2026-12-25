@@ -32,6 +32,15 @@ full offline checks and builds were repeated. No benchmark rerun or live
 data was needed. Nginx is digest-pinned. The new scripts use system OpenSSL
 and PostgreSQL tools. No Python or frontend dependencies changed.
 
+## Hosted verification after local review
+
+The first push to private main passed [both jobs on 09173a6](https://github.com/KRAZATEC/FLIGHTREC/actions/runs/51766893307).
+GitHub Actions recorded 156 offline tests in 7.77 seconds and 29 PostgreSQL
+tests in 16.67 seconds. The isolated profile, dashboard, runtime image and
+vulnerability checks also passed. For later revisions, match the full
+candidate SHA to the [workflow run](https://github.com/KRAZATEC/FLIGHTREC/actions/workflows/ci.yml)
+before recording approval.
+
 ## External evidence still required
 
 | Gate | Evidence required for approval | Current constraint |
@@ -39,11 +48,11 @@ and PostgreSQL tools. No Python or frontend dependencies changed.
 | Live ingress and credentials | Admin attestation of actual domain, verified TLS and renewal, firewall rules, egress and credential rotation | No target host or access method designated |
 | Independent custody | Reviewer-controlled ledger heads, receipt for durable encrypted offsite archive, separate key owner | Local temporary storage only |
 | Recovery and retention | Witnessed restore from offsite storage, post-backup withdrawals reapplied, timed RPO/RTO and deletion records including WAL and old exports | Only the synthetic drill was authorized |
-| Hosted CI and review | Protected branch, successful offline and frontend jobs on the exact commit, independent approving review and release decision | No Git remote, commit, connected matching repository or reviewer |
+| Hosted CI and review | Protected branch, successful offline and frontend jobs on the exact commit, independent approving review and release decision | Hosted checks available. Branch protection and independent approval still need evidence |
 
 Before approval record the candidate SHA, workflow URL, reviewer identity,
 dated change ticket, checkpoint location, restore evidence and residual
 risks in the private review system. Do not include credentials. Require a
 new review after any change to the candidate. A local self-review cannot
-satisfy the independent review requirement. No remote resource was created,
-production setting changed, reviewer contacted, or code pushed.
+satisfy the independent review requirement. No production settings changed
+and no reviewer was contacted.

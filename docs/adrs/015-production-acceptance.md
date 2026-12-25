@@ -15,3 +15,7 @@ limit accidental overwrite and partial recovery. Preserve withdrawal records.
 A local pass cannot approve the target host, prove separate custody or
 replace a reviewer. Hosted CI and independent approval must refer to the
 same immutable revision. See [operator procedures](../operations.md).
+
+Use the same read-only workflow for pushes, pull requests and manual reruns.
+Record the run URL and commit together. A green branch badge can move when
+another revision lands.
